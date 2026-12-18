@@ -1,0 +1,17 @@
+{
+  "eraId": "1912",
+  "sourceMode": "iiif",
+  "thumbUrl": "assets/panorama_1912_thumb.jpg",
+  "dziUrl": "assets/panorama_1912.dzi",
+  "tilesUrl": "assets/panorama_1912_files/",
+  "tileSize": 512,
+  "overlap": 1,
+  "format": "jpg",
+  "maxLevel": 13,
+  "size": [
+    6744,
+    5248
+  ],
+  "tileCount": 222,
+  "iiifBaseUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009160"
+}

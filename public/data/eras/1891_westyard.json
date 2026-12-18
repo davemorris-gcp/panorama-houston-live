@@ -1,0 +1,2088 @@
+{
+  "schema_version": "1.0.0",
+  "id": "1891",
+  "year": 1891,
+  "title": "Houston, Texas in 1891 (Looking South)",
+  "artist": "A. L. Westyard (published by H. Brosius)",
+  "repository": "Library of Congress Geography and Map Division (LCCN 75696598)",
+  "locResourceUrl": "https://www.loc.gov/item/75696598/",
+  "iiifBaseUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009150",
+  "iiifInfoUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009150/info.json",
+  "iiifThumbPct12Url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009150/full/pct:12.5/0/default.jpg",
+  "imageSize": [
+    12941,
+    8272
+  ],
+  "panoramaNeatline": [
+    120,
+    135,
+    12820,
+    5970
+  ],
+  "vignetteBandY": [
+    6025,
+    6925
+  ],
+  "initialOsdBoundsPx": [
+    5200,
+    2250,
+    4400,
+    2600
+  ],
+  "artistCamera": {
+    "center": [
+      -95.3618,
+      29.7615
+    ],
+    "zoom": 15.65,
+    "bearing": 175,
+    "pitch": 53,
+    "fov": 11,
+    "baseOsdZoom": 2.9
+  },
+  "gcps": [
+    {
+      "id": "main_commerce",
+      "label": "Main St & Commerce St (Allen's Landing)",
+      "px": [
+        6785,
+        3895
+      ],
+      "lngLat": [
+        -95.359584,
+        29.763727
+      ]
+    },
+    {
+      "id": "main_franklin",
+      "label": "Main St & Franklin Ave",
+      "px": [
+        7060,
+        3715
+      ],
+      "lngLat": [
+        -95.360178,
+        29.762979
+      ]
+    },
+    {
+      "id": "main_congress",
+      "label": "Main St & Congress Ave",
+      "px": [
+        7335,
+        3535
+      ],
+      "lngLat": [
+        -95.360771,
+        29.76223
+      ]
+    },
+    {
+      "id": "main_preston",
+      "label": "Main St & Preston Ave",
+      "px": [
+        7505,
+        3410
+      ],
+      "lngLat": [
+        -95.361364,
+        29.761482
+      ]
+    },
+    {
+      "id": "main_texas",
+      "label": "Main St & Texas Ave (Capitol/Rice Corner)",
+      "px": [
+        7830,
+        3160
+      ],
+      "lngLat": [
+        -95.362551,
+        29.759985
+      ]
+    },
+    {
+      "id": "main_capitol",
+      "label": "Main St & Capitol Ave",
+      "px": [
+        7985,
+        3040
+      ],
+      "lngLat": [
+        -95.363144,
+        29.759236
+      ]
+    },
+    {
+      "id": "main_mckinney",
+      "label": "Main St & McKinney St",
+      "px": [
+        8425,
+        2700
+      ],
+      "lngLat": [
+        -95.364924,
+        29.756991
+      ]
+    },
+    {
+      "id": "main_lamar",
+      "label": "Main St & Lamar St",
+      "px": [
+        8570,
+        2590
+      ],
+      "lngLat": [
+        -95.365518,
+        29.756243
+      ]
+    },
+    {
+      "id": "main_dallas",
+      "label": "Main St & Dallas Ave",
+      "px": [
+        8845,
+        2385
+      ],
+      "lngLat": [
+        -95.366705,
+        29.754746
+      ]
+    },
+    {
+      "id": "main_pierce",
+      "label": "Main St & Pierce St (Southern Horizon)",
+      "px": [
+        9435,
+        1945
+      ],
+      "lngLat": [
+        -95.369671,
+        29.751004
+      ]
+    },
+    {
+      "id": "sanjac_commerce",
+      "label": "San Jacinto St & Commerce St (Bridge South)",
+      "px": [
+        6330,
+        3695
+      ],
+      "lngLat": [
+        -95.357867,
+        29.762692
+      ]
+    },
+    {
+      "id": "sanjac_congress",
+      "label": "San Jacinto St & Congress Ave (Courthouse NE)",
+      "px": [
+        6895,
+        3315
+      ],
+      "lngLat": [
+        -95.359054,
+        29.761196
+      ]
+    },
+    {
+      "id": "sanjac_texas",
+      "label": "San Jacinto St & Texas Ave",
+      "px": [
+        7385,
+        2945
+      ],
+      "lngLat": [
+        -95.360834,
+        29.75895
+      ]
+    },
+    {
+      "id": "sanjac_mckinney",
+      "label": "San Jacinto St & McKinney St",
+      "px": [
+        7980,
+        2495
+      ],
+      "lngLat": [
+        -95.363207,
+        29.755957
+      ]
+    },
+    {
+      "id": "sanjac_dallas",
+      "label": "San Jacinto St & Dallas Ave",
+      "px": [
+        8415,
+        2170
+      ],
+      "lngLat": [
+        -95.364988,
+        29.753711
+      ]
+    },
+    {
+      "id": "sanjac_pierce",
+      "label": "San Jacinto St & Pierce St (Southern Horizon)",
+      "px": [
+        9095,
+        1785
+      ],
+      "lngLat": [
+        -95.367954,
+        29.749969
+      ]
+    },
+    {
+      "id": "fannin_congress",
+      "label": "Fannin St & Congress Ave (Courthouse NW)",
+      "px": [
+        7115,
+        3425
+      ],
+      "lngLat": [
+        -95.359913,
+        29.761713
+      ]
+    },
+    {
+      "id": "travis_franklin",
+      "label": "Travis St & Franklin Ave (Cotton Exch Corner)",
+      "px": [
+        7285,
+        3825
+      ],
+      "lngLat": [
+        -95.361036,
+        29.763496
+      ]
+    },
+    {
+      "id": "milam_congress",
+      "label": "Milam St & Congress Ave (Market Sq SW)",
+      "px": [
+        7775,
+        3755
+      ],
+      "lngLat": [
+        -95.362488,
+        29.763265
+      ]
+    },
+    {
+      "id": "milam_texas",
+      "label": "Milam St & Texas Ave",
+      "px": [
+        8265,
+        3380
+      ],
+      "lngLat": [
+        -95.364268,
+        29.761019
+      ]
+    },
+    {
+      "id": "louisiana_frank",
+      "label": "Louisiana St & Franklin Ave",
+      "px": [
+        7735,
+        4035
+      ],
+      "lngLat": [
+        -95.362753,
+        29.76453
+      ]
+    },
+    {
+      "id": "louisiana_prest",
+      "label": "Louisiana St & Preston Ave",
+      "px": [
+        8185,
+        3735
+      ],
+      "lngLat": [
+        -95.36394,
+        29.763034
+      ]
+    },
+    {
+      "id": "louisiana_texas",
+      "label": "Louisiana St & Texas Ave",
+      "px": [
+        8485,
+        3490
+      ],
+      "lngLat": [
+        -95.365127,
+        29.761537
+      ]
+    },
+    {
+      "id": "louisiana_mckin",
+      "label": "Louisiana St & McKinney St (Quality Hill)",
+      "px": [
+        9065,
+        3035
+      ],
+      "lngLat": [
+        -95.3675,
+        29.758543
+      ]
+    },
+    {
+      "id": "louisiana_dallas",
+      "label": "Louisiana St & Dallas Ave",
+      "px": [
+        9485,
+        2685
+      ],
+      "lngLat": [
+        -95.36928,
+        29.756298
+      ]
+    },
+    {
+      "id": "louisiana_pierce",
+      "label": "Louisiana St & Pierce St (Southern Horizon)",
+      "px": [
+        9940,
+        2185
+      ],
+      "lngLat": [
+        -95.372247,
+        29.752556
+      ]
+    },
+    {
+      "id": "smith_preston",
+      "label": "Smith St & Preston Ave (Preston Bridge East)",
+      "px": [
+        8415,
+        3845
+      ],
+      "lngLat": [
+        -95.364798,
+        29.763551
+      ]
+    },
+    {
+      "id": "bagby_texas",
+      "label": "Bagby St & Texas Ave",
+      "px": [
+        9065,
+        3735
+      ],
+      "lngLat": [
+        -95.367702,
+        29.763088
+      ]
+    },
+    {
+      "id": "bagby_mckinney",
+      "label": "Bagby St & McKinney St (Modern City Hall)",
+      "px": [
+        9595,
+        3255
+      ],
+      "lngLat": [
+        -95.370075,
+        29.760095
+      ]
+    },
+    {
+      "id": "crawford_frank",
+      "label": "Crawford St & Franklin Ave",
+      "px": [
+        5755,
+        3050
+      ],
+      "lngLat": [
+        -95.355027,
+        29.759875
+      ]
+    },
+    {
+      "id": "crawford_texas",
+      "label": "Crawford St & Texas Ave (Annunciation Corner)",
+      "px": [
+        6510,
+        2535
+      ],
+      "lngLat": [
+        -95.3574,
+        29.756881
+      ]
+    },
+    {
+      "id": "crawford_lamar",
+      "label": "Crawford St & Lamar St",
+      "px": [
+        7380,
+        1965
+      ],
+      "lngLat": [
+        -95.360367,
+        29.753139
+      ]
+    },
+    {
+      "id": "crawford_pierce",
+      "label": "Crawford St & Pierce St (Southern Horizon)",
+      "px": [
+        8220,
+        1495
+      ],
+      "lngLat": [
+        -95.36452,
+        29.7479
+      ]
+    },
+    {
+      "id": "confluence",
+      "label": "White Oak & Buffalo Bayou Confluence",
+      "px": [
+        7045,
+        4165
+      ],
+      "lngLat": [
+        -95.3593,
+        29.76665
+      ]
+    },
+    {
+      "id": "grand_central",
+      "label": "Washington Ave at Grand Central Depot ('G')",
+      "px": [
+        8560,
+        4315
+      ],
+      "lngLat": [
+        -95.3662,
+        29.76645
+      ]
+    },
+    {
+      "id": "frost_town_bend",
+      "label": "Frost Town (Vine & Race Sts in Bayou Bend)",
+      "px": [
+        4420,
+        3770
+      ],
+      "lngLat": [
+        -95.3532,
+        29.7634
+      ]
+    },
+    {
+      "id": "mckee_bridge",
+      "label": "McKee St Bridge over Buffalo Bayou",
+      "px": [
+        4130,
+        4240
+      ],
+      "lngLat": [
+        -95.3514,
+        29.7654
+      ]
+    },
+    {
+      "id": "ign_depot",
+      "label": "I&GN Depot (Congress & St. Emanuel, East End)",
+      "px": [
+        4910,
+        2720
+      ],
+      "lngLat": [
+        -95.35215,
+        29.75685
+      ]
+    },
+    {
+      "id": "antioch_fourth",
+      "label": "Clay & Robin Sts (Antioch Church, Fourth Ward)",
+      "px": [
+        9980,
+        3140
+      ],
+      "lngLat": [
+        -95.37209,
+        29.75627
+      ]
+    },
+    {
+      "id": "sixth_ward_sab",
+      "label": "Washington Ave & Sabine St (Old Sixth Ward)",
+      "px": [
+        9750,
+        4280
+      ],
+      "lngLat": [
+        -95.3725,
+        29.7672
+      ]
+    },
+    {
+      "id": "fifth_ward_hardy",
+      "label": "Hardy & Conti Sts (Fifth Ward Rail Hub)",
+      "px": [
+        5620,
+        4920
+      ],
+      "lngLat": [
+        -95.3551,
+        29.7705
+      ]
+    },
+    {
+      "id": "white_oak_bend1",
+      "label": "White Oak Bayou Bend (North of Grand Central)",
+      "px": [
+        7360,
+        4630
+      ],
+      "lngLat": [
+        -95.3618,
+        29.7691
+      ]
+    }
+  ],
+  "vignettes": [
+    {
+      "id": "vig_01_land_trust_interior",
+      "index": 1,
+      "title": "Texas Land & Trust Co.'s Bank & Safety Deposit Vaults (Interior)",
+      "caption1891": "LAND & TRUST COMPANY'S BANK, and SAFETY DEPOSIT VAULTS (Interior)",
+      "cropRect": [
+        120,
+        6025,
+        1225,
+        900
+      ],
+      "targetSpotId": "spot_land_trust_bank",
+      "lngLat": [
+        -95.36095,
+        29.7632
+      ],
+      "summary": "Ornate teller cages and fireproof safety deposit vaults of one of Houston's Gilded Age commercial banks on Franklin and Main."
+    },
+    {
+      "id": "vig_02_land_trust_exterior",
+      "index": 2,
+      "title": "Texas Land & Trust Co.'s Building (Exterior)",
+      "caption1891": "TRUST COMPANY'S BUILDING (Exterior)",
+      "cropRect": [
+        1365,
+        6025,
+        690,
+        900
+      ],
+      "targetSpotId": "spot_land_trust_bank",
+      "lngLat": [
+        -95.36095,
+        29.7632
+      ],
+      "summary": "Three-story pressed-brick banking house with cast-iron ground-floor arches in Downtown's Franklin Avenue financial row."
+    },
+    {
+      "id": "vig_03_street_railway_power",
+      "index": 3,
+      "title": "Electric Power Station of the Houston City Street Railway Co.",
+      "caption1891": "ELECTRIC POWER STATION OF THE HOUSTON CITY STREET RAILWAY CO.",
+      "cropRect": [
+        2125,
+        6025,
+        1800,
+        900
+      ],
+      "targetSpotId": "key_upper_F",
+      "lngLat": [
+        -95.35655,
+        29.76395
+      ],
+      "summary": "Built on Buffalo Bayou in 1891 (Key 'F') with a tall brick smokestack to power Houston's brand-new electric streetcar network."
+    },
+    {
+      "id": "vig_04_hampe_dry_goods",
+      "index": 4,
+      "title": "A. Hampe, Dry Goods and Millinery",
+      "caption1891": "A. HAMPE, DRY GOODS AND MILLINERY",
+      "cropRect": [
+        3985,
+        6025,
+        825,
+        900
+      ],
+      "targetSpotId": "spot_hampe_dry_goods",
+      "lngLat": [
+        -95.361624,
+        29.762467
+      ],
+      "summary": "Three-story Victorian dry-goods emporium crowned by a corner mansard tower along Houston's Main and Congress retail promenade."
+    },
+    {
+      "id": "vig_05_city_hall_market",
+      "index": 5,
+      "title": "Victorian City Hall and Town Market (1876)",
+      "caption1891": "CITY HALL AND TOWN MARKET",
+      "cropRect": [
+        4870,
+        6025,
+        1520,
+        900
+      ],
+      "targetSpotId": "key_upper_B",
+      "lngLat": [
+        -95.36234,
+        29.76266
+      ],
+      "summary": "Twin-towered 1876 municipal hall and public produce market on Block 34 (Key 'B'); burned in 1901, now Market Square Park."
+    },
+    {
+      "id": "vig_06_courthouse",
+      "index": 6,
+      "title": "The Harris County Courthouse at Houston (1883)",
+      "caption1891": "THE HARRIS COUNTY COURTHOUSE, AT HOUSTON",
+      "cropRect": [
+        6450,
+        6025,
+        1310,
+        900
+      ],
+      "targetSpotId": "key_upper_A",
+      "lngLat": [
+        -95.35978,
+        29.76108
+      ],
+      "summary": "Eugene T. Heiner's 1883 Victorian courthouse on Block 31 (Key 'A'); replaced in 1910 by the standing Beaux-Arts Harris County Courthouse."
+    },
+    {
+      "id": "vig_07_cotton_exchange",
+      "index": 7,
+      "title": "The Houston Cotton Exchange Building (1884)",
+      "caption1891": "THE HOUSTON COTTON EXCHANGE BUILDING",
+      "cropRect": [
+        7815,
+        6025,
+        1375,
+        900
+      ],
+      "targetSpotId": "key_upper_D",
+      "lngLat": [
+        -95.36137,
+        29.76353
+      ],
+      "summary": "Designed by Eugene T. Heiner in 1884 at 202 Travis Street (Key 'D'); the only building in the 1891 border gallery still standing intact!"
+    },
+    {
+      "id": "vig_08_gibbs_building",
+      "index": 8,
+      "title": "C. C. Gibb's Office Building, Cor. Franklin & Fannin Sts.",
+      "caption1891": "C. C. GIBB'S OFFICE BUILDING, COR. FRANKLIN & FANNIN STS., HOUSTON, TEXAS",
+      "cropRect": [
+        9250,
+        6025,
+        1165,
+        900
+      ],
+      "targetSpotId": "spot_gibbs_building",
+      "lngLat": [
+        -95.35985,
+        29.76295
+      ],
+      "summary": "Turreted three-story brick commercial block at Franklin and Fannin housing cotton brokers, attorneys, and railroad offices."
+    },
+    {
+      "id": "vig_09_planters_bank_interior",
+      "index": 9,
+      "title": "Planters and Mechanics' National Bank (Interior View)",
+      "caption1891": "PLANTERS AND MECHANICS' NATIONAL BANK, HOUSTON, TEXAS (Interior)",
+      "cropRect": [
+        10480,
+        6025,
+        1640,
+        900
+      ],
+      "targetSpotId": "spot_planters_bank",
+      "lngLat": [
+        -95.36055,
+        29.76305
+      ],
+      "summary": "Tiled banking lobby and wrought-iron teller screen of Planters and Mechanics' National Bank in Downtown Houston."
+    },
+    {
+      "id": "vig_10_planters_bank_exterior",
+      "index": 10,
+      "title": "Planters and Mechanics' National Bank (Exterior View)",
+      "caption1891": "PLANTERS AND MECHANICS' NATIONAL BANK, HOUSTON, TEXAS (Exterior)",
+      "cropRect": [
+        12145,
+        6025,
+        680,
+        900
+      ],
+      "targetSpotId": "spot_planters_bank",
+      "lngLat": [
+        -95.36055,
+        29.76305
+      ],
+      "summary": "Romanesque arched brick bank facade along Main and Franklin, illustrating Houston's rise as Texas's cotton-banking capital."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "key_upper_A",
+      "legendKey": "A",
+      "legendGroup": "upper",
+      "verbatimLegend": "A. Court House.",
+      "title1891": "1883 Victorian Harris County Courthouse",
+      "status": "replaced_historic",
+      "statusLabel": "Replaced in 1910 by Standing Historic Courthouse",
+      "lngLat": [
+        -95.35978,
+        29.76108
+      ],
+      "address": "301 Fannin St (Block 31, Courthouse Square)",
+      "hcad": "0010310000001",
+      "atlasId": "lost_courthouse_1883",
+      "vignetteId": "vig_06_courthouse",
+      "vignetteCrop": [
+        6450,
+        6025,
+        1310,
+        900
+      ],
+      "featuredChip": true,
+      "story1891": "Stamped 'A. Court House' and honored in the lower border gallery, Eugene T. Heiner's 1883 Victorian courthouse was the fourth county capitol on Courthouse Square since 1838.",
+      "storyNow": "Replaced in 1910 by the domed Beaux-Arts 1910 Harris County Courthouse, which still anchors Block 31 in restored splendor.",
+      "px": [
+        7035,
+        3315
+      ]
+    },
+    {
+      "id": "key_upper_B",
+      "legendKey": "B",
+      "legendGroup": "upper",
+      "verbatimLegend": "B. City Hall.",
+      "title1891": "1876 Victorian City Hall & Town Market",
+      "status": "vanished",
+      "statusLabel": "Vanished (Burned 1901 -> Market Square Park)",
+      "lngLat": [
+        -95.36234,
+        29.76266
+      ],
+      "address": "800 Congress Ave / 301 Milam St (Block 34, Market Square)",
+      "hcad": "0010340000001",
+      "atlasId": "lost_market_house_1876",
+      "vignetteId": "vig_05_city_hall_market",
+      "vignetteCrop": [
+        4870,
+        6025,
+        1520,
+        900
+      ],
+      "featuredChip": true,
+      "story1891": "Stamped 'B. City Hall' with twin Italianate clock and bell towers above bustling farmer's market stalls on Congress Square.",
+      "storyNow": "After the 1876 and 1904 Market Houses were lost to fires (1901, 1960), Block 34 served as parking before reopening as Market Square Park.",
+      "px": [
+        7650,
+        3555
+      ]
+    },
+    {
+      "id": "key_upper_C",
+      "legendKey": "C",
+      "legendGroup": "upper",
+      "verbatimLegend": "C. P.O. Building.",
+      "title1891": "1889 U.S. Post Office & Custom House",
+      "status": "vanished",
+      "statusLabel": "Vanished (Replaced After 1911 Federal Bldg)",
+      "lngLat": [
+        -95.35935,
+        29.76235
+      ],
+      "address": "201-211 Fannin St at Franklin Ave (Block 22)",
+      "story1891": "Stamped 'C. P.O. Building', this turreted red-brick Romanesque federal courthouse and post office opened c. 1889-1890 at the northeast corner of Fannin and Franklin.",
+      "storyNow": "Superseded when the 1911 Beaux-Arts Federal Building opened at 701 San Jacinto; Block 22 along Fannin and Franklin now holds Downtown commercial offices.",
+      "px": [
+        6775,
+        3550
+      ]
+    },
+    {
+      "id": "key_upper_D",
+      "aliases": [
+        "cotton_exchange_1884"
+      ],
+      "legendKey": "D",
+      "legendGroup": "upper",
+      "verbatimLegend": "D. Cotton Exchange.",
+      "title1891": "Houston Cotton Exchange Building (1884)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Built 1884, Restored)",
+      "lngLat": [
+        -95.36137,
+        29.76353
+      ],
+      "address": "202 Travis St at Franklin Ave (Block 19)",
+      "hcad": "0010190000013",
+      "vignetteId": "vig_07_cotton_exchange",
+      "vignetteCrop": [
+        7815,
+        6025,
+        1375,
+        900
+      ],
+      "featuredChip": true,
+      "story1891": "Stamped 'D. Cotton Exchange' and showcased in the border gallery, Eugene T. Heiner's Victorian Renaissance Revival landmark served cotton factors trading along Buffalo Bayou.",
+      "storyNow": "Still standing intact at 202 Travis Street in the Main Street/Market Square Historic District, the sole survivor from the 1891 border engraving gallery.",
+      "px": [
+        7342,
+        3782
+      ]
+    },
+    {
+      "id": "key_upper_E",
+      "legendKey": "E",
+      "legendGroup": "upper",
+      "verbatimLegend": "E. Water Works.",
+      "title1891": "Houston Water Works Pumping Station (1879-1891)",
+      "status": "vanished",
+      "statusLabel": "Vanished -> Near 1926 Buffalo Bayou Park Cistern",
+      "lngLat": [
+        -95.3692,
+        29.7641
+      ],
+      "address": "Buffalo Bayou Bluff near Sabine St",
+      "story1891": "Stamped 'E. Water Works', established in 1879 after the Market Square fire and expanded after artesian wells were discovered in 1887.",
+      "storyNow": "Evolved into the municipal water plant where the subterranean 1926 Buffalo Bayou Park Cistern still survives as a public art and civic landmark.",
+      "px": [
+        9315,
+        3883
+      ],
+      "showBayouExplainer": true
+    },
+    {
+      "id": "key_upper_F",
+      "legendKey": "F",
+      "legendGroup": "upper",
+      "verbatimLegend": "F. Power House, Electric Railway.",
+      "title1891": "Houston City Street Railway Electric Power Station (1891)",
+      "status": "vanished",
+      "statusLabel": "Vanished (1891 Trolley Power Plant)",
+      "lngLat": [
+        -95.35655,
+        29.76395
+      ],
+      "address": "Commerce St at La Branch St (South Bayou Bank)",
+      "vignetteId": "vig_03_street_railway_power",
+      "vignetteCrop": [
+        2125,
+        6025,
+        1800,
+        900
+      ],
+      "story1891": "Stamped 'F. Power House, Electric Railway' and illustrated in the border gallery; its coal-fired dynamos electrified Houston's streetcars beginning June 12, 1891.",
+      "storyNow": "Cleared during 20th-century bayou-front industrial redevelopment east of San Jacinto Street Bridge.",
+      "px": [
+        5635,
+        3495
+      ],
+      "showBayouExplainer": true
+    },
+    {
+      "id": "key_upper_G",
+      "legendKey": "G",
+      "legendGroup": "upper",
+      "verbatimLegend": "G. Grand Central Depot.",
+      "title1891": "H&TC / Southern Pacific Grand Central Depot (1887)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Replaced 1934 -> POST Houston / Amtrak)",
+      "lngLat": [
+        -95.3662,
+        29.76645
+      ],
+      "address": "902 Washington Ave at Franklin Ave",
+      "atlasId": "lost_grand_central_station_1887",
+      "featuredChip": true,
+      "story1891": "Stamped 'G. Grand Central Depot', Houston's busiest Victorian rail terminal where H&TC and Southern Pacific passenger trains met north of Buffalo Bayou.",
+      "storyNow": "Replaced by the 1934 Southern Pacific Station, then the 1961 Barbara Jordan Post Office (reborn as POST Houston) beside Houston's Amtrak station.",
+      "px": [
+        8560,
+        4315
+      ]
+    },
+    {
+      "id": "key_upper_H",
+      "legendKey": "H",
+      "legendGroup": "upper",
+      "verbatimLegend": "H. Union Depot.",
+      "title1891": "I&GN / Union Passenger Depot (1880)",
+      "status": "vanished",
+      "statusLabel": "Vanished -> Near 1911 Union Station (Daikin Park)",
+      "lngLat": [
+        -95.35215,
+        29.75685
+      ],
+      "address": "2100 Congress Ave at St. Emanuel St (East End)",
+      "atlasId": "lost_IGN_depot_1880",
+      "story1891": "Stamped 'H. Union Depot', serving International & Great Northern trains to Palestine, St. Louis, Laredo, and Galveston on Houston's east side.",
+      "storyNow": "Demolished in 1928; a few blocks west stands the preserved 1911 Union Station lobby of Daikin Park (Minute Maid Park).",
+      "px": [
+        4720,
+        2745
+      ]
+    },
+    {
+      "id": "key_upper_I",
+      "legendKey": "I",
+      "legendGroup": "upper",
+      "verbatimLegend": "I. Gulf Colorado & Santa Fe Depot.",
+      "title1891": "Gulf, Colorado & Santa Fe Railway Depot",
+      "status": "vanished",
+      "statusLabel": "Vanished (East End Rail Corridor)",
+      "lngLat": [
+        -95.3508,
+        29.7586
+      ],
+      "address": "Franklin Ave & Hutchins St (East Downtown)",
+      "story1891": "Stamped 'I. Gulf Colorado & Santa Fe Depot', built by Galveston merchants to bypass Houston quarantines before integrating into the city's east-side freight yards.",
+      "storyNow": "Occupied by US-59 / I-69 Eastex Freeway approach ramps and East Downtown redevelopment blocks.",
+      "px": [
+        4032,
+        3028
+      ]
+    },
+    {
+      "id": "key_upper_J",
+      "legendKey": "J",
+      "legendGroup": "upper",
+      "verbatimLegend": "J. San Antonio & Arkansas Pass. Depot.",
+      "title1891": "San Antonio & Aransas Pass ('SAP') Railway Depot",
+      "status": "vanished",
+      "statusLabel": "Vanished (Third Ward Rail Approach)",
+      "lngLat": [
+        -95.3498,
+        29.7524
+      ],
+      "address": "Polk & St. Charles / Dowling Corridor",
+      "story1891": "Printed verbatim in the 1891 legend as 'J. San Antonio & Arkansas Pass. Depot' for the San Antonio & Aransas Pass Railway entering from South-Central Texas.",
+      "storyNow": "Absorbed into Southern Pacific and later converted to East Downtown urban blocks and trail corridors.",
+      "px": [
+        4185,
+        1981
+      ]
+    },
+    {
+      "id": "key_upper_K",
+      "legendKey": "K",
+      "legendGroup": "upper",
+      "verbatimLegend": "K. New Orleans Depot.",
+      "title1891": "Texas & New Orleans (T&NO) Railway Depot",
+      "status": "vanished",
+      "statusLabel": "Vanished (Fifth Ward Rail Hub)",
+      "lngLat": [
+        -95.3512,
+        29.7689
+      ],
+      "address": "Conti & Maury Sts (Fifth Ward)",
+      "story1891": "Stamped 'K. New Orleans Depot' in Fifth Ward along the main trunk rail line linking Houston to Beaumont, Sabine Pass, and New Orleans.",
+      "storyNow": "Remains an active Union Pacific freight rail corridor through Fifth Ward.",
+      "px": [
+        4270,
+        4850
+      ]
+    },
+    {
+      "id": "key_upper_L",
+      "legendKey": "L",
+      "legendGroup": "upper",
+      "verbatimLegend": "L. Merchants & Planters Oil Co.",
+      "title1891": "Merchants & Planters Cottonseed Oil Co.",
+      "status": "vanished",
+      "statusLabel": "Vanished (1891 Cottonseed Oil Mill)",
+      "lngLat": [
+        -95.3468,
+        29.7662
+      ],
+      "address": "East Buffalo Bayou & Fifth Ward Rail Spur",
+      "story1891": "Stamped 'L. Merchants & Planters Oil Co.'; before Spindletop (1901), 'Oil Co.' in Houston meant giant steam mills pressing cottonseed into cooking oil and cattle cake.",
+      "storyNow": "Industrial East End / Fifth Ward bayou corridor east of Jensen Drive.",
+      "px": [
+        2308,
+        4578
+      ]
+    },
+    {
+      "id": "key_upper_M",
+      "legendKey": "M",
+      "legendGroup": "upper",
+      "verbatimLegend": "M. Southern Cotton Oil Co.",
+      "title1891": "Southern Cotton Oil Company Mill",
+      "status": "vanished",
+      "statusLabel": "Vanished (Fifth Ward Cottonseed Refinery)",
+      "lngLat": [
+        -95.3446,
+        29.7676
+      ],
+      "address": "Eastern Fifth Ward T&NO Rail Siding",
+      "story1891": "Stamped 'M. Southern Cotton Oil Co.', one of the largest industrial employers in eastern Fifth Ward in 1891.",
+      "storyNow": "Industrial warehouse and rail logistics district east of Downtown.",
+      "px": [
+        1308,
+        4966
+      ]
+    },
+    {
+      "id": "key_upper_N",
+      "legendKey": "N",
+      "legendGroup": "upper",
+      "verbatimLegend": "N. National Oil Co.",
+      "title1891": "National Cotton Oil Company Mill",
+      "status": "vanished",
+      "statusLabel": "Vanished (Sixth Ward Industrial Spur)",
+      "lngLat": [
+        -95.3768,
+        29.7692
+      ],
+      "address": "Decatur & Chaney / H&TC Rail Spur (West of Sixth Ward)",
+      "story1891": "Stamped 'N. National Oil Co.', documented in 1890s Houston City Directories employing Sixth Ward millwrights and pressmen near Decatur Street.",
+      "storyNow": "Redeveloped into Washington Corridor / Sawyer Yards residential and creative-industrial blocks.",
+      "px": [
+        10391,
+        4572
+      ]
+    },
+    {
+      "id": "key_upper_O",
+      "legendKey": "O",
+      "legendGroup": "upper",
+      "verbatimLegend": "O. Inman Compress Co.",
+      "title1891": "Inman Cotton Compress Company",
+      "status": "vanished",
+      "statusLabel": "Vanished (Fifth Ward Cotton Compress)",
+      "lngLat": [
+        -95.3541,
+        29.7669
+      ],
+      "address": "North Bank Buffalo Bayou near McKee & San Jacinto",
+      "story1891": "Stamped 'O. Inman Compress Co.', where giant steam-hydraulic presses compacted country cotton bales to high density for export railcars and barges.",
+      "storyNow": "Occupied by I-10 / US-59 interchange ramps and Northshore bayou greenway.",
+      "px": [
+        5186,
+        4385
+      ]
+    },
+    {
+      "id": "key_upper_P",
+      "legendKey": "P",
+      "legendGroup": "upper",
+      "verbatimLegend": "P. Peoples Compress.",
+      "title1891": "People's Cotton Compress",
+      "status": "vanished",
+      "statusLabel": "Vanished (Fifth Ward Rail Yards)",
+      "lngLat": [
+        -95.3526,
+        29.7678
+      ],
+      "address": "Rothwell & Conti Rail Sidings (Fifth Ward)",
+      "story1891": "Stamped 'P. Peoples Compress' amid Fifth Ward's dense cluster of cotton platforms and railroad tracks.",
+      "storyNow": "Cleared during mid-20th-century freeway and freight yard modernization.",
+      "px": [
+        4735,
+        4595
+      ]
+    },
+    {
+      "id": "key_upper_Q",
+      "legendKey": "Q",
+      "legendGroup": "upper",
+      "verbatimLegend": "Q. International Compress Works.",
+      "title1891": "International Cotton Compress Works",
+      "status": "vanished",
+      "statusLabel": "Vanished (East End I&GN Yards)",
+      "lngLat": [
+        -95.3504,
+        29.7599
+      ],
+      "address": "Commerce & Bastrop / St. Emanuel (East End)",
+      "story1891": "Stamped 'Q. International Compress Works', serving cotton trains arriving on the International & Great Northern Railroad.",
+      "storyNow": "Now part of East Downtown (EaDo) commercial and residential loft blocks.",
+      "px": [
+        3665,
+        3250
+      ]
+    },
+    {
+      "id": "key_upper_R",
+      "legendKey": "R",
+      "legendGroup": "upper",
+      "verbatimLegend": "R. Bayou City Press.",
+      "title1891": "Bayou City Cotton Compress",
+      "status": "vanished",
+      "statusLabel": "Vanished (Confluence North Bank)",
+      "lngLat": [
+        -95.3586,
+        29.76695
+      ],
+      "address": "North Bank at White Oak & Buffalo Bayou Confluence",
+      "story1891": "Stamped 'R. Bayou City Press', positioned right on the turning basin opposite Allen's Landing to load compressed cotton directly onto Galveston-bound barges.",
+      "storyNow": "Overlooked by the Main Street Viaduct and UH-Downtown bayou terraces.",
+      "px": [
+        6810,
+        4220
+      ],
+      "showBayouExplainer": true
+    },
+    {
+      "id": "key_upper_S",
+      "legendKey": "S",
+      "legendGroup": "upper",
+      "verbatimLegend": "S. Dickson Car Wheel Works.",
+      "title1891": "Dickson Car Wheel Works (1880)",
+      "status": "vanished",
+      "statusLabel": "Vanished -> Historic Sawyer Yards Industrial Precinct",
+      "lngLat": [
+        -95.3812,
+        29.7701
+      ],
+      "address": "Washington Ave & Sawyer St at H&TC Rail Line",
+      "story1891": "Stamped 'S. Dickson Car Wheel Works', founded by John F. Dickson to cast chilled-iron railroad wheels for railroads across the Southwest.",
+      "storyNow": "Heart of the Sawyer Yards creative arts and adaptive-reuse industrial district.",
+      "px": [
+        11039,
+        4718
+      ]
+    },
+    {
+      "id": "key_upper_T",
+      "legendKey": "T",
+      "legendGroup": "upper",
+      "verbatimLegend": "T. Phoenix Iron Works.",
+      "title1891": "Phoenix Iron Works & Foundry",
+      "status": "vanished",
+      "statusLabel": "Vanished (Fifth Ward Iron Foundry)",
+      "lngLat": [
+        -95.3534,
+        29.7688
+      ],
+      "address": "Conti & Carr Sts (Fifth Ward)",
+      "story1891": "Stamped 'T. Phoenix Iron Works', casting architectural iron columns, steam boilers, and lumber-mill machinery.",
+      "storyNow": "Light-industrial and residential corridor in near-north Fifth Ward.",
+      "px": [
+        5050,
+        4717
+      ]
+    },
+    {
+      "id": "key_upper_U",
+      "legendKey": "U",
+      "legendGroup": "upper",
+      "verbatimLegend": "U. Car Shops and Yards, So. Pac. Ry. Co.",
+      "title1891": "Southern Pacific Railway Car Shops & Yards",
+      "status": "vanished",
+      "statusLabel": "Vanished (Hardy Yards Redevelopment)",
+      "lngLat": [
+        -95.3492,
+        29.7712
+      ],
+      "address": "Hardy, Conti & Liberty Rd (Fifth Ward)",
+      "story1891": "Stamped 'U. Car Shops and Yards, So. Pac. Ry. Co.', anchoring the sprawling steam roundhouses and repair shops in the foreground of Westyard's panorama.",
+      "storyNow": "Known for over a century as the Hardy Rail Yards, cleared in the 2000s for Near Northside / Fifth Ward urban infill.",
+      "px": [
+        3480,
+        5382
+      ]
+    },
+    {
+      "id": "key_upper_V",
+      "legendKey": "V",
+      "legendGroup": "upper",
+      "verbatimLegend": "V. H. & T. C. Railway Shops.",
+      "title1891": "Houston & Texas Central (H&TC) Railway Shops",
+      "status": "vanished",
+      "statusLabel": "Vanished (North of POST Houston)",
+      "lngLat": [
+        -95.3676,
+        29.7689
+      ],
+      "address": "Washington Ave & White Oak Bayou Ravine",
+      "story1891": "Stamped 'V. H. & T. C. Railway Shops', visible in the lower-right foreground with circular locomotive roundhouse stalls and machine shops.",
+      "storyNow": "Traversed by I-10 Katy Freeway and White Oak Bayou Greenway trails.",
+      "px": [
+        8723,
+        4622
+      ]
+    },
+    {
+      "id": "key_upper_W",
+      "legendKey": "W",
+      "legendGroup": "upper",
+      "verbatimLegend": "W. Cotton Gin.",
+      "title1891": "Buffalo Bayou Steam Cotton Gin",
+      "status": "vanished",
+      "statusLabel": "Vanished (McKee Street Bend)",
+      "lngLat": [
+        -95.3519,
+        29.7661
+      ],
+      "address": "North Bank Buffalo Bayou near McKee St Bridge",
+      "story1891": "Stamped 'W. Cotton Gin' beside the natural horseshoe bend of Buffalo Bayou opposite Frost Town.",
+      "storyNow": "Part of James Bute Park and the rectified Buffalo Bayou East greenway.",
+      "px": [
+        4376,
+        4343
+      ]
+    },
+    {
+      "id": "key_upper_X",
+      "legendKey": "X",
+      "legendGroup": "upper",
+      "verbatimLegend": "X. Houston Ice Works.",
+      "title1891": "Houston Ice & Brewing Works",
+      "status": "vanished",
+      "statusLabel": "Vanished (Precursor to Magnolia Brewery Site)",
+      "lngLat": [
+        -95.3665,
+        29.7643
+      ],
+      "address": "Franklin Ave & Washington Ave at Buffalo Bayou",
+      "story1891": "Stamped 'X. Houston Ice Works', manufacturing artificial block ice from artesian water along Buffalo Bayou before air conditioning or home refrigeration.",
+      "storyNow": "Bayou-bank gateway between Theater District plazas and POST Houston.",
+      "px": [
+        8772,
+        3961
+      ]
+    },
+    {
+      "id": "key_upper_Y",
+      "legendKey": "Y",
+      "legendGroup": "upper",
+      "verbatimLegend": "Y. Axle Grease Factory.",
+      "title1891": "Houston Axle Grease & Lubricant Factory",
+      "status": "vanished",
+      "statusLabel": "Vanished (Foreground Fifth Ward)",
+      "lngLat": [
+        -95.3558,
+        29.7718
+      ],
+      "address": "Hardy & Opelousas / Liberty Corridor (Fifth Ward)",
+      "story1891": "Stamped 'Y. Axle Grease Factory' in the immediate foreground, supplying wagon-wheel and railcar lubricants.",
+      "storyNow": "Near Northside / Hardy Street corridor just north of I-10.",
+      "px": [
+        5785,
+        5130
+      ]
+    },
+    {
+      "id": "key_upper_Z",
+      "legendKey": "Z",
+      "legendGroup": "upper",
+      "verbatimLegend": "Z. Steamboat Wharves.",
+      "title1891": "Steamboat Wharves at Allen's Landing (1836 Birthplace)",
+      "status": "survivor",
+      "statusLabel": "Preserved Historic Landing Park",
+      "lngLat": [
+        -95.35938,
+        29.76585
+      ],
+      "address": "1001 Commerce St (Foot of Main Street)",
+      "featuredChip": true,
+      "story1891": "Stamped 'Z. Steamboat Wharves' where Augustus and John Kirby Allen founded Houston in August 1836; sidewheel steamers and cotton barges line the natural turning basin.",
+      "storyNow": "Preserved as Allen's Landing Park alongside the 1910 Sunset Coffee Building at the confluence of Buffalo and White Oak Bayous.",
+      "px": [
+        6435,
+        3785
+      ],
+      "showBayouExplainer": true
+    },
+    {
+      "id": "key_lower_a",
+      "legendKey": "a",
+      "legendGroup": "lower",
+      "verbatimLegend": "a. Masonic Temple.",
+      "title1891": "Grand Masonic Temple of Texas (1885)",
+      "status": "vanished",
+      "statusLabel": "Vanished (1885-1907 -> Commercial Block)",
+      "lngLat": [
+        -95.3627,
+        29.75935
+      ],
+      "address": "615 Main St at Capitol Ave (Block 69)",
+      "atlasId": "lost_masonic_temple_1885",
+      "story1891": "Stamped 'a. Masonic Temple', Eugene T. Heiner's ornate Victorian Gothic temple served as headquarters of the Grand Lodge of Texas until 1904.",
+      "storyNow": "Replaced in the early 20th century along the Main Street METRORail corridor.",
+      "px": [
+        7950,
+        2985
+      ]
+    },
+    {
+      "id": "key_lower_b",
+      "legendKey": "b",
+      "legendGroup": "lower",
+      "verbatimLegend": "b. Armory.",
+      "title1891": "Houston Light Guard Armory",
+      "status": "vanished",
+      "statusLabel": "Vanished (Gilded Age Militia Hall)",
+      "lngLat": [
+        -95.36165,
+        29.7597
+      ],
+      "address": "1012-1016 Texas Ave / Fannin St",
+      "story1891": "Stamped 'b. Armory', drill hall and gala ballroom of the Houston Light Guard (organized 1873), hosting governors' balls and civic receptions.",
+      "storyNow": "Occupied by Downtown office towers and hospitality blocks near Texas and Fannin.",
+      "px": [
+        7597,
+        3092
+      ]
+    },
+    {
+      "id": "key_lower_c",
+      "legendKey": "c",
+      "legendGroup": "lower",
+      "verbatimLegend": "c. Capital Hotel.",
+      "title1891": "The Capitol Hotel (1883) on 1837 Republic Capitol Site",
+      "status": "replaced_historic",
+      "statusLabel": "Replaced in 1913 by Standing Rice Hotel",
+      "lngLat": [
+        -95.362584,
+        29.760392
+      ],
+      "address": "909 Texas Ave at Main St (Block 57)",
+      "hcad": "0010570000009",
+      "atlasId": "lost_capitol_hotel_1883",
+      "featuredChip": true,
+      "story1891": "Stamped 'c. Capital Hotel', five-story Victorian luxury hotel built on the exact corner where the 1837 First Capitol of the Republic of Texas stood.",
+      "storyNow": "Razed in 1912 by Jesse H. Jones to erect the 18-story 1913 Rice Hotel, preserved as historic residences and restaurants.",
+      "px": [
+        7896,
+        3177
+      ]
+    },
+    {
+      "id": "key_lower_d",
+      "legendKey": "d",
+      "legendGroup": "lower",
+      "verbatimLegend": "d. Bayles Hotel.",
+      "title1891": "Bayles Hotel (Main & Franklin Commercial Hotel)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Main & Franklin Commercial Core)",
+      "lngLat": [
+        -95.36015,
+        29.76345
+      ],
+      "address": "114-118 Main St at Franklin Ave (Block 15)",
+      "story1891": "Stamped 'd. Bayles Hotel', a four-story masonry commercial hotel at Main and Franklin serving planters, cotton factors, and rail travelers steps from Allen's Landing.",
+      "storyNow": "Part of the Main Street / Market Square Historic District commercial precinct.",
+      "px": [
+        7158,
+        3786
+      ]
+    },
+    {
+      "id": "key_lower_e",
+      "legendKey": "e",
+      "legendGroup": "lower",
+      "verbatimLegend": "e. Opera House.",
+      "title1891": "Sweeney & Coombs Opera House (1890)",
+      "status": "vanished",
+      "statusLabel": "Vanished (318 Fannin St Theater Site)",
+      "lngLat": [
+        -95.36048,
+        29.76141
+      ],
+      "address": "318-320 Fannin St between Congress & Preston (Block 32)",
+      "atlasId": "lost_pillot_opera_house_1880",
+      "story1891": "Stamped 'e. Opera House', Houston's premier Gilded Age stage where touring Broadway companies, Edwin Booth, and Sarah Bernhardt performed.",
+      "storyNow": "Facing the west side of the 1910 Courthouse Square along Fannin Street.",
+      "px": [
+        7235,
+        3355
+      ]
+    },
+    {
+      "id": "key_lower_f",
+      "legendKey": "f",
+      "legendGroup": "lower",
+      "verbatimLegend": "f. Electric Light Works.",
+      "title1891": "Citizens' Electric Light & Power Works",
+      "status": "vanished",
+      "statusLabel": "Vanished (Early Downtown Arc-Light Plant)",
+      "lngLat": [
+        -95.35395,
+        29.76365
+      ],
+      "address": "South Bank Buffalo Bayou at Frost Town Bridge",
+      "story1891": "Stamped 'f. Electric Light Works' beside the Frost Town bayou bridge, generating early carbon-arc street lighting and incandescent power for Houston.",
+      "storyNow": "Buffalo Bayou greenway bank near James Bute Park east of Downtown.",
+      "px": [
+        5065,
+        4055
+      ]
+    },
+    {
+      "id": "spot_land_trust_bank",
+      "legendKey": "V1",
+      "legendGroup": "vignette",
+      "verbatimLegend": "Border Vignettes #1-2: Land & Trust Company's Bank",
+      "title1891": "Texas Land & Trust Company's Bank & Vaults",
+      "status": "vanished",
+      "statusLabel": "Border Engraving #1-2 (Franklin Banking Row)",
+      "lngLat": [
+        -95.36095,
+        29.7632
+      ],
+      "address": "Main & Franklin Ave (Block 20)",
+      "vignetteId": "vig_01_land_trust_interior",
+      "vignetteCrop": [
+        120,
+        6025,
+        1935,
+        900
+      ],
+      "story1891": "Featured in the opening two panels of the 1891 lower border gallery showing both its pressed-brick corner facade and walk-in safety deposit vaults.",
+      "storyNow": "Part of the historic Franklin and Main commercial banking core near Market Square.",
+      "px": [
+        7118,
+        3672
+      ]
+    },
+    {
+      "id": "spot_hampe_dry_goods",
+      "legendKey": "V4",
+      "legendGroup": "vignette",
+      "verbatimLegend": "Border Vignette #4: A. Hampe, Dry Goods and Millinery",
+      "title1891": "A. Hampe, Dry Goods & Millinery Emporium",
+      "status": "vanished",
+      "statusLabel": "Border Engraving #4 (1891 Retail Landmark)",
+      "lngLat": [
+        -95.361624,
+        29.762467
+      ],
+      "address": "Congress & Travis / Main Mercantile Row",
+      "vignetteId": "vig_04_hampe_dry_goods",
+      "vignetteCrop": [
+        3985,
+        6025,
+        825,
+        900
+      ],
+      "story1891": "Honored in Border Panel #4 with its distinctive mansard corner turret, awnings, and horse-drawn carriages outside large plate-glass millinery windows.",
+      "storyNow": "Located in the Main Street / Market Square Historic District.",
+      "px": [
+        7487,
+        3575
+      ]
+    },
+    {
+      "id": "spot_gibbs_building",
+      "legendKey": "V8",
+      "legendGroup": "vignette",
+      "verbatimLegend": "Border Vignette #8: C. C. Gibb's Office Building",
+      "title1891": "C. C. Gibb's Office Building (Franklin & Fannin)",
+      "status": "vanished",
+      "statusLabel": "Border Engraving #8 (Franklin & Fannin)",
+      "lngLat": [
+        -95.35985,
+        29.76295
+      ],
+      "address": "Corner of Franklin Ave & Fannin St",
+      "vignetteId": "vig_08_gibbs_building",
+      "vignetteCrop": [
+        9250,
+        6025,
+        1165,
+        900
+      ],
+      "story1891": "Depicted in Border Panel #8 with a witches-hat corner turret and wrap-around iron balcony housing 1891 cotton factors, land agents, and attorneys.",
+      "storyNow": "Downtown north-end block at Franklin Avenue and Fannin Street.",
+      "px": [
+        6935,
+        3728
+      ]
+    },
+    {
+      "id": "spot_planters_bank",
+      "legendKey": "V9",
+      "legendGroup": "vignette",
+      "verbatimLegend": "Border Vignettes #9-10: Planters and Mechanics' National Bank",
+      "title1891": "Planters and Mechanics' National Bank",
+      "status": "vanished",
+      "statusLabel": "Border Engraving #9-10 (Main & Franklin)",
+      "lngLat": [
+        -95.36055,
+        29.76305
+      ],
+      "address": "Main St at Franklin Ave",
+      "vignetteId": "vig_10_planters_bank_exterior",
+      "vignetteCrop": [
+        10480,
+        6025,
+        2345,
+        900
+      ],
+      "story1891": "Showcased in the final two panels of the 1891 border gallery (both interior banking hall and Romanesque arched brick facade).",
+      "storyNow": "Near the intersection of Main Street METRORail and Franklin Avenue.",
+      "px": [
+        7205,
+        3712
+      ]
+    },
+    {
+      "id": "annunciation_1869",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Catholic: Church of the Annunciation, Texas and Crawford.",
+      "title1891": "Church of the Annunciation (1869-1871)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Oldest Sanctuary on Original Site)",
+      "lngLat": [
+        -95.35727,
+        29.75642
+      ],
+      "address": "1618 Texas Ave at Crawford St (Block 101)",
+      "hcad": "0011010000001",
+      "featuredChip": true,
+      "story1891": "Listed in the 1891 Catholic Church Directory ('Texas and Crawford'); remodeled by Nicholas J. Clayton with its soaring Romanesque spire dominating eastern Houston.",
+      "storyNow": "Still stands intact directly across Crawford Street from Daikin Park (Minute Maid Park).",
+      "px": [
+        6708,
+        2618
+      ]
+    },
+    {
+      "id": "christ_church_1839",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Episcopal: Christ Church, North-East Cor. Texas Ave and Fannin.",
+      "title1891": "Christ Church Cathedral (1839 Site / 1893 Sanctuary)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Congregation on Site Since 1839)",
+      "lngLat": [
+        -95.36106,
+        29.75956
+      ],
+      "address": "1117 Texas Ave at Fannin St (Block 55)",
+      "hcad": "0010550000019",
+      "story1891": "Listed in the 1891 Episcopal Directory ('North-East Cor. Texas Ave and Fannin'); Houston's oldest congregation on its original 1839 half-block.",
+      "storyNow": "Still active in the heart of Downtown with its 1893 Gothic Revival sanctuary and cloister.",
+      "px": [
+        7420,
+        3035
+      ]
+    },
+    {
+      "id": "antioch_baptist_1875",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Colored: Antioch Baptist Church, Between Smith and Sabine.",
+      "title1891": "Antioch Missionary Baptist Church (1875)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Oldest African American Brick Church)",
+      "lngLat": [
+        -95.37209,
+        29.75627
+      ],
+      "address": "500 Clay St (Freedmen's Town / Fourth Ward)",
+      "hcad": "0321670000022",
+      "featuredChip": true,
+      "story1891": "First entry in the 1891 Colored Church Directory ('Between Smith and Sabine'); founded in 1866 with Rev. Jack Yates as first pastor and built in brick starting 1875.",
+      "storyNow": "Still stands at Clay and Bagby surrounded by Downtown skyscrapers and Allen Center.",
+      "px": [
+        9780,
+        3120
+      ]
+    },
+    {
+      "id": "shearn_methodist_1883",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Methodist: Shearn Memorial M. E. Church, Travis and Milan.",
+      "title1891": "Shearn Memorial Methodist Episcopal Church (1883)",
+      "status": "vanished",
+      "statusLabel": "Vanished (1883-1909 -> First Methodist Heritage)",
+      "lngLat": [
+        -95.36368,
+        29.76128
+      ],
+      "address": "805-819 Texas Ave between Travis & Milam (Block 58)",
+      "atlasId": "lost_shearn_methodist_church_1884",
+      "story1891": "Listed in the 1891 Methodist Directory with a tall corner spire on Texas Avenue; mother congregation of First United Methodist Church Houston.",
+      "storyNow": " Congregation relocated south to Main & Clay in 1910; Block 58 is now part of Theater/Historic Downtown.",
+      "px": [
+        8155,
+        3275
+      ]
+    },
+    {
+      "id": "temple_beth_israel_1870",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Hebrew: Temple Beth Israel, Crawford and Franklin.",
+      "title1891": "Temple Beth Israel (1870 Sanctuary)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Texas's Oldest Jewish Congregation, est. 1854)",
+      "lngLat": [
+        -95.355003,
+        29.759617
+      ],
+      "address": "Franklin Ave & Crawford St (Block 105, Second Ward)",
+      "story1891": "Listed under 'HEBREW' in the 1891 Church Directory ('Crawford and Franklin'); Texas's oldest Jewish congregation dedicated this brick temple in 1870.",
+      "storyNow": "Congregation later built the landmark 1925 San Jacinto temple (now Heinen Theatre) and modern Meyerland sanctuary.",
+      "px": [
+        5835,
+        3130
+      ]
+    },
+    {
+      "id": "jerusalem_baptist_emancipation",
+      "legendKey": "+",
+      "legendGroup": "church",
+      "verbatimLegend": "Colored: Jerusalem Baptist Church, Emancipation Ground.",
+      "title1891": "Jerusalem Baptist Church at Emancipation Ground",
+      "status": "vanished",
+      "statusLabel": "Historic Juneteenth Site (Third Ward)",
+      "lngLat": [
+        -95.3645,
+        29.7448
+      ],
+      "address": "Emancipation Park Corridor (Third Ward)",
+      "story1891": "Listed in the 1891 Colored Church Directory at 'Emancipation Ground', purchased in 1872 by Rev. Jack Yates and Third/Fourth Ward leaders to celebrate Juneteenth.",
+      "storyNow": "Emancipation Park remains Texas's oldest public park and a UNESCO Slave Route site in Third Ward.",
+      "px": [
+        8205,
+        1126
+      ]
+    },
+    {
+      "id": "kennedy_bakery_1860",
+      "legendKey": "*",
+      "legendGroup": "survivor",
+      "verbatimLegend": "Surviving 1860s Brick Storefront (813 Congress Ave)",
+      "title1891": "Kennedy Steam Bakery Building (c. 1860-1869)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Oldest Commercial Building on Site)",
+      "lngLat": [
+        -95.362019,
+        29.763137
+      ],
+      "address": "813 Congress Ave (Facing Market Square, Block 19)",
+      "hcad": "0010190000002",
+      "featuredChip": true,
+      "story1891": "Narrow two-story brick bakery and trading post storefront directly across Congress Avenue from the 1876 City Hall & Market House.",
+      "storyNow": "Designated a City of Houston Protected Landmark (long home to La Carafe) overlooking Market Square Park.",
+      "px": [
+        7546,
+        3699
+      ]
+    },
+    {
+      "id": "sweeney_coombs_1889",
+      "legendKey": "*",
+      "legendGroup": "survivor",
+      "verbatimLegend": "Surviving 1889 Victorian Corner Turret (301 Main St)",
+      "title1891": "Sweeney, Coombs & Fredericks Jewelry Building (1889)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Built 1889)",
+      "lngLat": [
+        -95.360729,
+        29.762028
+      ],
+      "address": "301 Main St at Congress Ave (Block 32)",
+      "hcad": "0010320000005",
+      "story1891": "Designed by Eugene T. Heiner with a signature corner turret for Houston's premier jewelers at the Main and Congress streetcar transfer.",
+      "storyNow": "Still stands at 301 Main Street with its Victorian corner turret intact.",
+      "px": [
+        7271,
+        3499
+      ]
+    },
+    {
+      "id": "kellum_noble_1847",
+      "legendKey": "*",
+      "legendGroup": "survivor",
+      "verbatimLegend": "Surviving 1847 Brick Gallery House (Sam Houston Park)",
+      "title1891": "Kellum-Noble House & Early City Park (1847)",
+      "status": "survivor",
+      "statusLabel": "Still Standing on Original 1847 Foundation",
+      "lngLat": [
+        -95.37231,
+        29.7589
+      ],
+      "address": "212 Dallas St / 1100 Bagby St (Sam Houston Park)",
+      "hcad": "0400030000013",
+      "featuredChip": true,
+      "story1891": "Built by Nathaniel Kellum in 1847 from hand-molded bayou clay bricks; acquired by the City in 1899 to establish Houston's first public park.",
+      "storyNow": "Houston's oldest brick residence on its original foundation, operated by The Heritage Society.",
+      "px": [
+        9620,
+        3490
+      ]
+    },
+    {
+      "id": "house_mansion_1872",
+      "legendKey": "H72",
+      "legendGroup": "landmark",
+      "verbatimLegend": "Quality Hill Mansion Block (1010 Louisiana St)",
+      "title1891": "Thomas W. House Jr. Mansion on Quality Hill (1872)",
+      "status": "vanished",
+      "statusLabel": "Vanished -> Now 71-Story Wells Fargo Plaza (302m)",
+      "lngLat": [
+        -95.368226,
+        29.758427
+      ],
+      "address": "1000-1010 Louisiana St (Full Block 144)",
+      "hcad": "0011440000001",
+      "atlasId": "lost_house_mansion_quality_hill_1870",
+      "featuredChip": true,
+      "story1891": "Full-block Victorian garden estate of merchant-banker Thomas W. House Jr. along tree-shaded residential Louisiana Street.",
+      "storyNow": "Demolished in 1936; that single garden block now holds the 302-meter, 71-story Wells Fargo Plaza supertall.",
+      "px": [
+        9368,
+        2736
+      ]
+    },
+    {
+      "id": "frost_town_1840",
+      "legendKey": "FT",
+      "legendGroup": "landmark",
+      "verbatimLegend": "Frost Town ('El Barrio del Alacran') Bayou Bend",
+      "title1891": "Frost Town / El Barrio del Alacran (1830s-1950s)",
+      "status": "vanished",
+      "statusLabel": "Erased by US-59 / I-69 Eastex Freeway Viaduct",
+      "lngLat": [
+        -95.3532,
+        29.7634
+      ],
+      "address": "Vine, Race & Arch Streets below McKee St Bridge",
+      "atlasId": "lost_frost_town_germantown_cottages_1850",
+      "featuredChip": true,
+      "story1891": "Houston's earliest immigrant working-class neighborhood (German, Irish, African American, and Mexican American families) nestled inside a natural bayou horseshoe bend.",
+      "storyNow": "Cleared in the 1950s for elevated US-59 / I-69 freeway piers and flood-control channel rectification beside James Bute Park.",
+      "px": [
+        4380,
+        3760
+      ],
+      "showBayouExplainer": true
+    }
+  ],
+  "churchDirectory": [
+    {
+      "denomination": "Baptist",
+      "name": "Baptist Mission",
+      "location1891": "Washington St.",
+      "ward": "Sixth Ward",
+      "lngLat": [
+        -95.3712,
+        29.7674
+      ]
+    },
+    {
+      "denomination": "Baptist",
+      "name": "First Baptist Church",
+      "location1891": "Cor. Rusk and Fannin.",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.3621,
+        29.7582
+      ]
+    },
+    {
+      "denomination": "Baptist",
+      "name": "German Baptist Church",
+      "location1891": "Clay, 4th Ward.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3706,
+        29.7574
+      ]
+    },
+    {
+      "denomination": "Baptist",
+      "name": "Second Baptist Church",
+      "location1891": "5th Ward, Cor. Hardy and Liberty.",
+      "ward": "Fifth Ward",
+      "lngLat": [
+        -95.3551,
+        29.7722
+      ]
+    },
+    {
+      "denomination": "Catholic",
+      "name": "Church of the Annunciation",
+      "location1891": "Texas and Crawford.",
+      "ward": "Third Ward",
+      "spotId": "annunciation_1869",
+      "lngLat": [
+        -95.35727,
+        29.75642
+      ]
+    },
+    {
+      "denomination": "Catholic",
+      "name": "St. Joseph Chapel",
+      "location1891": "North-West Cor. of Franklin and Caroline.",
+      "ward": "Second Ward",
+      "lngLat": [
+        -95.3577,
+        29.7618
+      ]
+    },
+    {
+      "denomination": "Catholic",
+      "name": "St. Joseph Church",
+      "location1891": "South-West Cor. of Clay and Kane.",
+      "ward": "Sixth Ward",
+      "lngLat": [
+        -95.3742,
+        29.7681
+      ]
+    },
+    {
+      "denomination": "Catholic",
+      "name": "St. Patricks Church",
+      "location1891": "Conti and Maury.",
+      "ward": "Fifth Ward",
+      "lngLat": [
+        -95.3468,
+        29.7695
+      ]
+    },
+    {
+      "denomination": "Episcopal",
+      "name": "Christ Church",
+      "location1891": "North-East Cor. Texas Ave and Fannin.",
+      "ward": "Third Ward",
+      "spotId": "christ_church_1839",
+      "lngLat": [
+        -95.36106,
+        29.75956
+      ]
+    },
+    {
+      "denomination": "Episcopal",
+      "name": "Mission of the Epiphany",
+      "location1891": "Hardy and Conti.",
+      "ward": "Fifth Ward",
+      "lngLat": [
+        -95.3551,
+        29.7695
+      ]
+    },
+    {
+      "denomination": "Episcopal",
+      "name": "St. John's Mission of Christ Church",
+      "location1891": "Shanghai and Leland.",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.3548,
+        29.7512
+      ]
+    },
+    {
+      "denomination": "Hebrew",
+      "name": "Temple Beth Israel",
+      "location1891": "Crawford and Franklin.",
+      "ward": "Second Ward",
+      "spotId": "temple_beth_israel_1870",
+      "lngLat": [
+        -95.355003,
+        29.759617
+      ]
+    },
+    {
+      "denomination": "Lutheran",
+      "name": "First German Evangelical Lutheran",
+      "location1891": "Texas Ave. and Milan.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3641,
+        29.7616
+      ]
+    },
+    {
+      "denomination": "Lutheran",
+      "name": "German Lutheran Trinity",
+      "location1891": "Louisiana between Preston and Prairie.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3647,
+        29.7627
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "First German M. E. Church",
+      "location1891": "McKinney and Milan.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3663,
+        29.7584
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "German M. E. Church",
+      "location1891": "Cor. Preston and Hamilton.",
+      "ward": "Second Ward",
+      "lngLat": [
+        -95.3535,
+        29.7582
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "Hardy St. M. E. Church",
+      "location1891": "West side of Hardy, Betw. Stevens and James.",
+      "ward": "Fifth Ward",
+      "lngLat": [
+        -95.3552,
+        29.7712
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "McKee St. M. E. Church",
+      "location1891": "Between Providence and Conti.",
+      "ward": "Fifth Ward",
+      "lngLat": [
+        -95.3518,
+        29.7681
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "Shearn Memorial M. E. Church",
+      "location1891": "Travis and Milan.",
+      "ward": "Fourth Ward",
+      "spotId": "shearn_methodist_1883",
+      "lngLat": [
+        -95.36368,
+        29.76128
+      ]
+    },
+    {
+      "denomination": "Methodist",
+      "name": "Washington Street M. E. Church",
+      "location1891": "Washington.",
+      "ward": "Sixth Ward",
+      "lngLat": [
+        -95.3735,
+        29.7676
+      ]
+    },
+    {
+      "denomination": "Presbyterian",
+      "name": "First Presbyterian Church",
+      "location1891": "Between Main and Travis.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3652,
+        29.7575
+      ]
+    },
+    {
+      "denomination": "Presbyterian",
+      "name": "Lubbock St. Presbyterian Church",
+      "location1891": "Between Sabine and Silver.",
+      "ward": "Sixth Ward",
+      "lngLat": [
+        -95.3736,
+        29.7661
+      ]
+    },
+    {
+      "denomination": "Presbyterian",
+      "name": "Second Presbyterian Church",
+      "location1891": "Lamar and Crawford.",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.3602,
+        29.7542
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Antioch Baptist Church",
+      "location1891": "Between Smith and Sabine.",
+      "ward": "Fourth Ward",
+      "spotId": "antioch_baptist_1875",
+      "lngLat": [
+        -95.37209,
+        29.75627
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Brown's Chapel, A. M. E. C.",
+      "location1891": "Washington Road Court and Wichman.",
+      "ward": "Sixth Ward",
+      "lngLat": [
+        -95.3768,
+        29.7682
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Fourth Missionary Baptist",
+      "location1891": "Broadway and Lamar.",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.3542,
+        29.7518
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "First Mission Baptist Church",
+      "location1891": "Walker and Bagby.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3694,
+        29.7611
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Jerusalem Baptist Church",
+      "location1891": "Emancipation Ground.",
+      "ward": "Third Ward",
+      "spotId": "jerusalem_baptist_emancipation",
+      "lngLat": [
+        -95.3645,
+        29.7448
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Mount Vernon M. E. Church",
+      "location1891": "Vine and Shoa.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3765,
+        29.7565
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Trinity M. E. Church",
+      "location1891": "Travis Bld.",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.3672,
+        29.7525
+      ]
+    },
+    {
+      "denomination": "Colored Congregations",
+      "name": "Wesley Chapel A. M. E. Church",
+      "location1891": "Prairie and Texas Ave.",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.3532,
+        29.7562
+      ]
+    }
+  ]
+}

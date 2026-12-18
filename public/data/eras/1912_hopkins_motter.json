@@ -1,0 +1,1244 @@
+{
+  "schema_version": "1.0.0",
+  "id": "1912",
+  "year": 1912,
+  "title": "Houston, Texas in 1912 - A Modern City (Looking Northeast)",
+  "artist": "Hopkins & Motter (814 Stewart Bldg., Houston)",
+  "repository": "Library of Congress Geography and Map Division (LCCN 75696599)",
+  "locResourceUrl": "https://www.loc.gov/item/75696599/",
+  "iiifBaseUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009160",
+  "iiifInfoUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009160/info.json",
+  "iiifThumbPct12Url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009160/full/pct:12.5/0/default.jpg",
+  "imageSize": [
+    6744,
+    5248
+  ],
+  "panoramaNeatline": [
+    345,
+    370,
+    6360,
+    4135
+  ],
+  "geoBounds": [
+    -95.368265,
+    29.755688,
+    -95.355916,
+    29.767044
+  ],
+  "initialOsdBoundsPx": [
+    700,
+    950,
+    4800,
+    3150
+  ],
+  "featuredCorridorIds": [
+    "main_st",
+    "texas_ave",
+    "fannin_st",
+    "congress_ave"
+  ],
+  "artistCamera": {
+    "center": [
+      -95.3622,
+      29.7598
+    ],
+    "zoom": 16.05,
+    "bearing": 32,
+    "pitch": 56,
+    "fov": 12,
+    "baseOsdZoom": 2.35
+  },
+  "gcps": [
+    {
+      "id": "main_walker",
+      "label": "Main St & Walker Ave (Bender Hotel / Beatty Corner)",
+      "px": [
+        1235,
+        3600
+      ],
+      "lngLat": [
+        -95.364331,
+        29.75774
+      ]
+    },
+    {
+      "id": "main_rusk",
+      "label": "Main St & Rusk Ave (Carter Building Corner)",
+      "px": [
+        2065,
+        2975
+      ],
+      "lngLat": [
+        -95.363738,
+        29.758488
+      ]
+    },
+    {
+      "id": "main_capitol",
+      "label": "Main St & Capitol Ave (Texas Co. / Stowers Corner)",
+      "px": [
+        2745,
+        2480
+      ],
+      "lngLat": [
+        -95.363144,
+        29.759236
+      ]
+    },
+    {
+      "id": "main_texas",
+      "label": "Main St & Texas Ave (Rice Hotel / Binz Corner)",
+      "px": [
+        3295,
+        2090
+      ],
+      "lngLat": [
+        -95.362551,
+        29.759985
+      ]
+    },
+    {
+      "id": "main_prairie",
+      "label": "Main St & Prairie Ave",
+      "px": [
+        3715,
+        1795
+      ],
+      "lngLat": [
+        -95.361958,
+        29.760733
+      ]
+    },
+    {
+      "id": "main_preston",
+      "label": "Main St & Preston Ave (Scanlan Building Corner)",
+      "px": [
+        4055,
+        1550
+      ],
+      "lngLat": [
+        -95.361364,
+        29.761482
+      ]
+    },
+    {
+      "id": "main_congress",
+      "label": "Main St & Congress Ave (Union National Bank Corner)",
+      "px": [
+        4340,
+        1345
+      ],
+      "lngLat": [
+        -95.360771,
+        29.76223
+      ]
+    },
+    {
+      "id": "main_franklin",
+      "label": "Main St & Franklin Ave (First National Bank Corner)",
+      "px": [
+        4585,
+        1175
+      ],
+      "lngLat": [
+        -95.360178,
+        29.762979
+      ]
+    },
+    {
+      "id": "main_commerce",
+      "label": "Main St & Commerce St (Viaduct Approach)",
+      "px": [
+        4795,
+        1025
+      ],
+      "lngLat": [
+        -95.359584,
+        29.763727
+      ]
+    },
+    {
+      "id": "fannin_rusk",
+      "label": "Fannin St & Rusk Ave",
+      "px": [
+        3145,
+        3500
+      ],
+      "lngLat": [
+        -95.362879,
+        29.757971
+      ]
+    },
+    {
+      "id": "fannin_capitol",
+      "label": "Fannin St & Capitol Ave (Burnett Hotel Corner)",
+      "px": [
+        3635,
+        2905
+      ],
+      "lngLat": [
+        -95.362286,
+        29.758719
+      ]
+    },
+    {
+      "id": "fannin_texas",
+      "label": "Fannin St & Texas Ave (Christ Church / Interurban)",
+      "px": [
+        4045,
+        2375
+      ],
+      "lngLat": [
+        -95.361693,
+        29.759468
+      ]
+    },
+    {
+      "id": "fannin_preston",
+      "label": "Fannin St & Preston Ave (Stewart / Courthouse)",
+      "px": [
+        4625,
+        1700
+      ],
+      "lngLat": [
+        -95.360506,
+        29.760964
+      ]
+    },
+    {
+      "id": "fannin_congress",
+      "label": "Fannin St & Congress Ave (Courthouse NW)",
+      "px": [
+        4850,
+        1465
+      ],
+      "lngLat": [
+        -95.359913,
+        29.761713
+      ]
+    },
+    {
+      "id": "sanjac_capitol",
+      "label": "San Jacinto St & Capitol Ave (1911 Federal Building)",
+      "px": [
+        4635,
+        3235
+      ],
+      "lngLat": [
+        -95.361427,
+        29.758202
+      ]
+    },
+    {
+      "id": "sanjac_texas",
+      "label": "San Jacinto St & Texas Ave",
+      "px": [
+        4855,
+        2600
+      ],
+      "lngLat": [
+        -95.360834,
+        29.75895
+      ]
+    },
+    {
+      "id": "sanjac_preston",
+      "label": "San Jacinto St & Preston Ave (Courthouse SE)",
+      "px": [
+        5185,
+        1775
+      ],
+      "lngLat": [
+        -95.359647,
+        29.760447
+      ]
+    },
+    {
+      "id": "travis_rusk",
+      "label": "Travis St & Rusk Ave",
+      "px": [
+        1320,
+        2555
+      ],
+      "lngLat": [
+        -95.364596,
+        29.759005
+      ]
+    },
+    {
+      "id": "travis_capitol",
+      "label": "Travis St & Capitol Ave (Bristol Hotel Corner)",
+      "px": [
+        1995,
+        2145
+      ],
+      "lngLat": [
+        -95.364003,
+        29.759754
+      ]
+    },
+    {
+      "id": "travis_texas",
+      "label": "Travis St & Texas Ave (Chronicle / Post Corner)",
+      "px": [
+        2555,
+        1835
+      ],
+      "lngLat": [
+        -95.36341,
+        29.760502
+      ]
+    },
+    {
+      "id": "travis_preston",
+      "label": "Travis St & Preston Ave (Market Square SE)",
+      "px": [
+        3415,
+        1410
+      ],
+      "lngLat": [
+        -95.362223,
+        29.761999
+      ]
+    },
+    {
+      "id": "travis_congress",
+      "label": "Travis St & Congress Ave (Market Square NE)",
+      "px": [
+        3755,
+        1235
+      ],
+      "lngLat": [
+        -95.36163,
+        29.762747
+      ]
+    },
+    {
+      "id": "milam_capitol",
+      "label": "Milam St & Capitol Ave",
+      "px": [
+        1365,
+        1890
+      ],
+      "lngLat": [
+        -95.364861,
+        29.760271
+      ]
+    },
+    {
+      "id": "milam_texas",
+      "label": "Milam St & Texas Ave",
+      "px": [
+        1930,
+        1630
+      ],
+      "lngLat": [
+        -95.364268,
+        29.761019
+      ]
+    },
+    {
+      "id": "milam_congress",
+      "label": "Milam St & Congress Ave (Market Square NW)",
+      "px": [
+        3325,
+        1130
+      ],
+      "lngLat": [
+        -95.362488,
+        29.763265
+      ]
+    },
+    {
+      "id": "louisiana_texas",
+      "label": "Louisiana St & Texas Ave (City Auditorium NE)",
+      "px": [
+        1400,
+        1465
+      ],
+      "lngLat": [
+        -95.365127,
+        29.761537
+      ]
+    }
+  ],
+  "vignettes": [
+    {
+      "id": "vig_1912_ship_channel",
+      "index": 1,
+      "title": "Houston Ship Channel (Top-Left Inset)",
+      "caption1891": "HOUSTON SHIP CHANNEL - Brings the Trans-Mississippi country 500 miles nearer to the sea",
+      "cropRect": [
+        390,
+        415,
+        1655,
+        935
+      ],
+      "targetSpotId": "cotton_exchange_1884",
+      "lngLat": [
+        -95.36136,
+        29.7635
+      ],
+      "summary": "Upper-left photographic vignette celebrating deep-water navigation along Buffalo Bayou and the Houston Ship Channel, whose dredging opened Houston as a global cotton and oil port in 1914."
+    },
+    {
+      "id": "vig_1912_main_viaduct",
+      "index": 2,
+      "title": "New Main Street Viaduct (1912, Top-Right Inset)",
+      "caption1891": "NEW VIADUCT - Reinforced-Concrete Arch Spanning Buffalo Bayou & Rail Yards",
+      "cropRect": [
+        5220,
+        770,
+        1125,
+        745
+      ],
+      "targetSpotId": "first_national_bank_1905",
+      "lngLat": [
+        -95.3596,
+        29.76373
+      ],
+      "summary": "Oval engineering inset showcasing the brand-new 1912 reinforced-concrete Main Street Viaduct carrying electric streetcars high over Buffalo Bayou, White Oak Bayou, and northern rail yards."
+    },
+    {
+      "id": "vig_1912_courthouse",
+      "index": 3,
+      "title": "Harris County Courthouse (1910, Cost $500,000)",
+      "caption1891": "HARRIS COUNTY COURTHOUSE COST $500,000.",
+      "cropRect": [
+        5265,
+        2750,
+        1050,
+        1365
+      ],
+      "targetSpotId": "courthouse_1910",
+      "lngLat": [
+        -95.35979,
+        29.76109
+      ],
+      "summary": "Lower-right architectural portrait of Lang & Witchell's newly completed 1910 Beaux-Arts Harris County Courthouse on Block 31, restored in 2011 and standing today."
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "rice_hotel_1912",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "RICE HOTEL (18-Story Skyscraper at Main & Texas)",
+      "title1891": "The Rice Hotel (18 Stories, Block 57)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (1913 Landmark, Now The Rice Lofts)",
+      "lngLat": [
+        -95.362644,
+        29.760428
+      ],
+      "address": "909 Texas Ave at Main St (Block 57)",
+      "story1891": "Jesse H. Jones's 18-story Rice Hotel rises on the site of the 1837 Republic of Texas Capitol and 1883 Capitol Hotel; Hopkins & Motter rendered the twin-wing skyscraper completed months ahead of its May 1913 opening.",
+      "storyNow": "Still anchors Main Street and Texas Avenue as The Rice residential lofts and Crystal Ballroom.",
+      "px": [
+        3190,
+        1924
+      ],
+      "hcad": "0010570000009",
+      "featuredChip": true,
+      "aliases": [
+        "Rice Hotel",
+        "Capitol Hotel Site",
+        "909 Texas Ave"
+      ]
+    },
+    {
+      "id": "carter_bldg_1910",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "CARTER BLDG. (Houston's Tallest Skyscraper in 1912)",
+      "title1891": "Carter Building (16 Stories, 1910)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Now JW Marriott Houston Downtown)",
+      "lngLat": [
+        -95.364185,
+        29.758404
+      ],
+      "address": "806 Main St at Rusk Ave (Block 92)",
+      "story1891": "Built in 1910 by lumber magnate Samuel Fain Carter and designed by Sanguinet & Staats, this 16-story steel-frame skyscraper at Main and Rusk was the tallest building in Houston when Hopkins & Motter drew the 1912 panorama.",
+      "storyNow": "Expanded to 22 stories in 1923 and preserved today as the JW Marriott Houston Downtown.",
+      "px": [
+        1623,
+        3055
+      ],
+      "hcad": "1423010010001",
+      "featuredChip": true,
+      "aliases": [
+        "Carter Building",
+        "806 Main St",
+        "JW Marriott Houston Downtown"
+      ]
+    },
+    {
+      "id": "courthouse_1910",
+      "legendKey": "CV",
+      "legendGroup": "upper",
+      "verbatimLegend": "HARRIS COUNTY COURTHOUSE COST $500,000. (Full Block 31 & Inset)",
+      "title1891": "1910 Harris County Courthouse (Full Block 31)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Restored 2011 Historic Landmark)",
+      "lngLat": [
+        -95.35978,
+        29.76108
+      ],
+      "address": "301 Fannin St (Courthouse Square, Block 31)",
+      "story1891": "Completed in 1910 by Lang & Witchell in Beaux-Arts granite and pink brick, replacing Eugene T. Heiner's 1883 courthouse on Houston's 1836 Courthouse Square; showcased in both the panorama and the bottom-right portrait inset.",
+      "storyNow": "Restored to its 1910 dome, rotunda, and stained-glass splendor in 2011; houses the Texas First and Fourteenth Courts of Appeals.",
+      "px": [
+        4991,
+        1612
+      ],
+      "hcad": "0010310000001",
+      "featuredChip": true,
+      "aliases": [
+        "Harris County Courthouse",
+        "1910 Courthouse",
+        "301 Fannin St"
+      ]
+    },
+    {
+      "id": "federal_building_1911",
+      "legendKey": "CV",
+      "legendGroup": "upper",
+      "verbatimLegend": "1911 U.S. Post Office & Federal Courthouse (San Jacinto & Capitol)",
+      "title1891": "Sam Houston U.S. Post Office & Custom House (1911)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (1911 Federal Landmark)",
+      "lngLat": [
+        -95.361295,
+        29.757569
+      ],
+      "address": "701 San Jacinto St at Capitol Ave (Block 78)",
+      "story1891": "Designed under Supervising Architect James Knox Taylor and opened in 1911, this Beaux-Arts limestone post office and federal courthouse replaced the 1888 Fannin & Franklin post office.",
+      "storyNow": "Still stands on Block 78 at 701 San Jacinto Street as the historic Sam Houston Station.",
+      "px": [
+        4754,
+        3734
+      ],
+      "hcad": "0010780000001",
+      "featuredChip": true,
+      "aliases": [
+        "U.S. Post Office",
+        "Federal Building",
+        "701 San Jacinto St"
+      ]
+    },
+    {
+      "id": "scanlan_bldg_1908",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "The Scanlan Building (405 Main St, 11 Stories)",
+      "title1891": "The Scanlan Building (11 Stories, 1908)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Daniel Burnham & Co. Skyscraper)",
+      "lngLat": [
+        -95.361332,
+        29.761075
+      ],
+      "address": "405 Main St at Preston Ave (Block 45)",
+      "story1891": "Commissioned by the daughters of former Mayor T. H. Scanlan and designed by Chicago's Daniel H. Burnham & Co. in 1908, bringing true Chicago-school steel-frame architecture and an open light-court plan to Main Street.",
+      "storyNow": "Houston's oldest surviving skyscraper office tower, listed on the National Register of Historic Places.",
+      "px": [
+        4109,
+        1678
+      ],
+      "hcad": "0010450000009",
+      "featuredChip": true,
+      "aliases": [
+        "Scanlan Building",
+        "405 Main St"
+      ]
+    },
+    {
+      "id": "union_national_bank_1911",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "Union National Bank Building (220 Main St, 12 Stories)",
+      "title1891": "Union National Bank Building (12 Stories, 1911)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Now Hotel Icon)",
+      "lngLat": [
+        -95.360821,
+        29.762647
+      ],
+      "address": "220 Main St at Congress Ave (Block 20)",
+      "story1891": "Designed by Mauran & Russell in 1911 at the northwest corner of Main and Congress with colossal Corinthian banking-hall columns and an ornate terra-cotta cornice.",
+      "storyNow": "Still commands Main and Congress as Hotel Icon at 220 Main Street.",
+      "px": [
+        4258,
+        1251
+      ],
+      "hcad": "0010200000001",
+      "featuredChip": true,
+      "aliases": [
+        "Union National Bank",
+        "Hotel Icon",
+        "220 Main St"
+      ]
+    },
+    {
+      "id": "cotton_exchange_1884",
+      "legendKey": "CM",
+      "legendGroup": "upper",
+      "verbatimLegend": "Houston Cotton Exchange (202 Travis St, 2,500,000 Bales Annually)",
+      "title1891": "Houston Cotton Exchange Building (1884)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (NRHP Landmark, 202 Travis)",
+      "lngLat": [
+        -95.361489,
+        29.763437
+      ],
+      "address": "202 Travis St at Franklin Ave (Block 19)",
+      "story1891": "Eugene T. Heiner's 1884 brick-and-limestone exchange floor remained the hub of Houston's 2.5-million-bale inland cotton market celebrated in the 1912 panorama's statistics panel.",
+      "storyNow": "Preserved intact at 202 Travis Street as one of Houston's premier Victorian commercial landmarks.",
+      "px": [
+        3834,
+        1102
+      ],
+      "hcad": "0010190000013",
+      "featuredChip": true,
+      "aliases": [
+        "Cotton Exchange",
+        "202 Travis St"
+      ]
+    },
+    {
+      "id": "christ_church_1893",
+      "legendKey": "CH",
+      "legendGroup": "church",
+      "verbatimLegend": "Christ Church Cathedral (NE Corner Texas & Fannin)",
+      "title1891": "Christ Church Cathedral (1893 Sanctuary)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Congregation on Site Since 1839)",
+      "lngLat": [
+        -95.361286,
+        29.759532
+      ],
+      "address": "1117 Texas Ave at Fannin St (Block 55)",
+      "story1891": "Built in 1893 in Gothic Revival red brick by architect Silas McBee on Houston's original 1839 Episcopal church lot, pictured right beside Waddell's Housefurnishing Co. on Block 55.",
+      "storyNow": "Still active at 1117 Texas Avenue surrounded by its historic sanctuary and cloister.",
+      "px": [
+        4330,
+        2322
+      ],
+      "hcad": "0010550000019",
+      "featuredChip": true,
+      "aliases": [
+        "Christ Church",
+        "Christ Church Cathedral",
+        "1117 Texas Ave"
+      ]
+    },
+    {
+      "id": "bender_hotel_1911",
+      "legendKey": "HT",
+      "legendGroup": "upper",
+      "verbatimLegend": "BENDER HOTEL (Main & Walker, 10 Stories)",
+      "title1891": "Bender Hotel (10 Stories, 1911)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Later San Jacinto Hotel, Demolished 2004)",
+      "lngLat": [
+        -95.364458,
+        29.758092
+      ],
+      "address": "814-820 Main St at Walker Ave (Block 92)",
+      "story1891": "Opened in 1911 by Eugene L. Bender right beside the Carter Building on Block 92, featuring a rooftop garden, 10th-floor ballroom, and Louis XVI marble lobby.",
+      "storyNow": "Later renamed the San Jacinto Hotel and converted to offices before demolition in 2004.",
+      "px": [
+        1294,
+        3273
+      ],
+      "atlasId": "lost_tremont_house_1873",
+      "featuredChip": true,
+      "aliases": [
+        "Bender Hotel",
+        "San Jacinto Hotel",
+        "820 Main St"
+      ]
+    },
+    {
+      "id": "new_beatty_bldg_1912",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "NEW BEATTY BLDG. (Main & Walker SE Corner)",
+      "title1891": "New Beatty Building (1912)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Beatty-West Building, Demolished 2007)",
+      "lngLat": [
+        -95.363925,
+        29.757804
+      ],
+      "address": "815-817 Main St at Walker Ave (Block 93)",
+      "story1891": "Six-story concrete-and-brick office building erected on Block 93 directly across Main Street from the Bender Hotel, anchoring the rapid southward expansion of Main Street commerce.",
+      "storyNow": "Later remodeled as the Beatty-West Building and demolished in 2007.",
+      "px": [
+        1813,
+        3575
+      ],
+      "atlasId": "lost_coh_lm_beatty_west_building_1912",
+      "aliases": [
+        "New Beatty Building",
+        "Beatty-West Building",
+        "815 Main St"
+      ]
+    },
+    {
+      "id": "stowers_bldg_1913",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "10-Story Stowers Tower (820 Fannin St, Block 93)",
+      "title1891": "Stowers Building (10 Stories, 820 Fannin St)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Now Aloft Hotel Downtown)",
+      "lngLat": [
+        -95.36339,
+        29.75776
+      ],
+      "address": "820 Fannin St at Walker Ave (Block 93)",
+      "story1891": "Ten-story terra-cotta retail and furniture skyscraper designed by Green & Finger for G. A. Stowers Furniture Co. on Block 93, depicted rising on Fannin Street alongside the New Beatty Building.",
+      "storyNow": "Preserved as a historic downtown landmark and restored into the Aloft Houston Downtown hotel.",
+      "px": [
+        2540,
+        3525
+      ],
+      "hcad": "0010930000001",
+      "aliases": [
+        "Stowers Building",
+        "820 Fannin St",
+        "Aloft Hotel"
+      ]
+    },
+    {
+      "id": "texas_company_bldg_1908",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "TEXAS CO. (1908 First Texaco Headquarters, Main & Capitol)",
+      "title1891": "The Texas Company Building (1908 / Great Jones)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Part of Jones on Main)",
+      "lngLat": [
+        -95.363609,
+        29.759162
+      ],
+      "address": "708 Main St at Capitol Ave (Block 81)",
+      "story1891": "Built in 1908 by Jesse H. Jones at the southwest corner of Main and Capitol as the first Houston headquarters of The Texas Company (Texaco), topped by a rooftop radio mast.",
+      "storyNow": "Later known as the Bankers Mortgage and Great Jones Building; stands today within the Jones on Main complex next to the 1929 Gulf Building.",
+      "px": [
+        2289,
+        2546
+      ],
+      "hcad": "0010810000003",
+      "aliases": [
+        "Texas Co. Building",
+        "Bankers Mortgage Building",
+        "Great Jones Building",
+        "708 Main St"
+      ]
+    },
+    {
+      "id": "stowers_furniture_1906",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "STOWERS FURNITURE COMPANY (Block 80 Retail House)",
+      "title1891": "Stowers Furniture Company Store (Capitol & Main)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Pre-1913 Storefront, Block 80)",
+      "lngLat": [
+        -95.362936,
+        29.758779
+      ],
+      "address": "701-705 Main St at Capitol Ave (Block 80)",
+      "story1891": "Five-story commercial showroom of G. A. Stowers Furniture Company on the southeast corner of Main and Capitol prior to the firm's move into its 10-story 1913 Fannin Street tower.",
+      "storyNow": "Block 80 was later redeveloped with the 1929 Texas State Hotel and 1966 Houston Bar Center.",
+      "px": [
+        2927,
+        2878
+      ],
+      "aliases": [
+        "Stowers Furniture Company"
+      ]
+    },
+    {
+      "id": "mason_bldg_1894",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "Mason Building (Main & Rusk, Block 80)",
+      "title1891": "Mason Building (1894, Main & Rusk)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Replaced by 723 Main St)",
+      "lngLat": [
+        -95.363331,
+        29.758553
+      ],
+      "address": "723 Main St at Rusk Ave (Block 80)",
+      "story1891": "Prominent arched brick office block at Main and Rusk that served as an early home of The Houston Club and marked the southern frontier of 1890s business blocks before the 1910 skyscraper boom.",
+      "storyNow": "Cleared in the mid-20th century for the Houston Bar Center on Block 80.",
+      "px": [
+        2511,
+        3030
+      ],
+      "aliases": [
+        "Mason Building",
+        "723 Main St"
+      ]
+    },
+    {
+      "id": "burnett_hotel_1912",
+      "legendKey": "HT",
+      "legendGroup": "lower",
+      "verbatimLegend": "BURNETT HOTEL (Capitol & Fannin, Block 79)",
+      "title1891": "Burnett Hotel (Capitol & Fannin)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Replaced by 1915 Texaco Building)",
+      "lngLat": [
+        -95.362193,
+        29.758276
+      ],
+      "address": "1101 Capitol Ave at Fannin St (Block 79)",
+      "story1891": "Brick commercial hotel at the southeast corner of Capitol and Fannin on Block 79, overlooking the neighboring tennis courts and the brand-new 1911 U.S. Post Office across San Jacinto.",
+      "storyNow": "Cleared within three years for Warren & Wetmore's 1915 Texas Company Building (720 San Jacinto).",
+      "px": [
+        3744,
+        3310
+      ],
+      "aliases": [
+        "Burnett Hotel"
+      ]
+    },
+    {
+      "id": "att_preston_office_1912",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "8-Story Telephone Exchange Building (Capitol & San Jacinto)",
+      "title1891": "Southwestern Telegraph & Telephone Building (1912)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (1121 Capitol St)",
+      "lngLat": [
+        -95.361495,
+        29.758629
+      ],
+      "address": "1121 Capitol Ave at San Jacinto St (Block 70)",
+      "story1891": "Eight-story fireproof steel-and-brick exchange headquarters completed in 1912 at Capitol and San Jacinto to switch Houston's growing urban and interurban telephone network.",
+      "storyNow": "Still stands at 1121 Capitol Street as the AT&T Preston Main Office.",
+      "px": [
+        4346,
+        2941
+      ],
+      "hcad": "0010700000001",
+      "aliases": [
+        "AT&T Preston Main Office",
+        "1121 Capitol St",
+        "Southwestern Bell"
+      ]
+    },
+    {
+      "id": "interurban_station_1911",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "GALVESTON-HOUSTON INTERURBAN STATION & JAMES BUTE CO. PAINTS",
+      "title1891": "Galveston-Houston Interurban Station & James Bute Co.",
+      "status": "vanished",
+      "statusLabel": "Vanished (Now 609 Main Tower)",
+      "lngLat": [
+        -95.362145,
+        29.759409
+      ],
+      "address": "1014-1020 Texas Ave at Fannin St (Block 69)",
+      "story1891": "Electric interurban passenger depot beside James Bute Co. Paints on Block 69; sleek interurban cars are drawn turning off Fannin onto Texas Avenue labeled 'INTERURBAN TO GALVESTON'.",
+      "storyNow": "Interurban rail service ran until 1936; Block 69 now holds the 48-story 609 Main at Texas tower.",
+      "px": [
+        3657,
+        2445
+      ],
+      "aliases": [
+        "Galveston-Houston Interurban Station",
+        "James Bute Co. Paints"
+      ]
+    },
+    {
+      "id": "binz_building_1895",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "The Binz Building (1895, 6-Story Steel-Frame Landmark)",
+      "title1891": "The Binz Building (1895, Main & Texas)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Houston's First Skyscraper, Demolished 1951)",
+      "lngLat": [
+        -95.362133,
+        29.760065
+      ],
+      "address": "513-519 Main St / 1001 Texas Ave (Block 56)",
+      "story1891": "Erected in 1895 by Jacob Binz as Houston's first modern six-story steel-frame office building, standing directly across Main Street from the soaring 1912 Rice Hotel.",
+      "storyNow": "Demolished in 1951 for a modern bank building at Main and Texas.",
+      "px": [
+        3631,
+        2083
+      ],
+      "atlasId": "lost_binz_building_1895",
+      "aliases": [
+        "Binz Building",
+        "513 Main St",
+        "1001 Texas Ave"
+      ]
+    },
+    {
+      "id": "st_jean_hotel_1912",
+      "legendKey": "HT",
+      "legendGroup": "lower",
+      "verbatimLegend": "ST. JEAN HOTEL (Prairie Ave, Block 56)",
+      "title1891": "St. Jean Hotel (Prairie & Fannin)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Block 56 Commercial Site)",
+      "lngLat": [
+        -95.36165,
+        29.760194
+      ],
+      "address": "1014 Prairie Ave near Fannin St (Block 56)",
+      "story1891": "Commercial hotel fronting Prairie Avenue on Block 56 behind the Binz Building and across from the Scanlan Building.",
+      "storyNow": "Later replaced by mid-century downtown retail and office structures on Block 56.",
+      "px": [
+        3977,
+        2022
+      ],
+      "aliases": [
+        "St. Jean Hotel"
+      ]
+    },
+    {
+      "id": "waddells_furniture_1912",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "WADDELL'S HOUSEFURNISHING COMPANY (Prairie & San Jacinto)",
+      "title1891": "Waddell's Housefurnishing Company (Block 55)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Now Christ Church Cathedral Precinct)",
+      "lngLat": [
+        -95.360791,
+        29.759676
+      ],
+      "address": "1118-1122 Prairie Ave at San Jacinto St (Block 55)",
+      "story1891": "Five-story home-furnishings emporium occupying the north half of Block 55 immediately behind Christ Church Cathedral.",
+      "storyNow": "Later cleared for cathedral facilities and downtown office redevelopment.",
+      "px": [
+        4644,
+        2206
+      ],
+      "aliases": [
+        "Waddell's Housefurnishing Company",
+        "Waddell's"
+      ]
+    },
+    {
+      "id": "stewart_bldg_1906",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "STEWART BLDG. (Hopkins & Motter Studio, Suite 814) & THE CARGILL CO.",
+      "title1891": "Stewart Building & The Cargill Co. Stationers (1906)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Demolished 1973)",
+      "lngLat": [
+        -95.360455,
+        29.760469
+      ],
+      "address": "405 Fannin St at Preston Ave (Block 46)",
+      "story1891": "Eight-story 1906 Stewart Building at Fannin and Preston housed the studio of panorama artists Hopkins & Motter ('814 Stewart Bldg.', signed in the lower-left cartouche) beside The Cargill Co. printers and stationers.",
+      "storyNow": "Demolished in 1973; Block 46 still retains the neighboring 1919 Mafrige Building and 1924 Sam Houston Hotel.",
+      "px": [
+        4714,
+        1854
+      ],
+      "aliases": [
+        "Stewart Building",
+        "The Cargill Co.",
+        "405 Fannin St",
+        "Hopkins & Motter Studio"
+      ]
+    },
+    {
+      "id": "paul_building_1907",
+      "legendKey": "SK",
+      "legendGroup": "lower",
+      "verbatimLegend": "Paul Building (1018 Preston Ave, Block 45)",
+      "title1891": "Paul Building (1907, Preston & Fannin)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (1018 Preston St)",
+      "lngLat": [
+        -95.36103,
+        29.760783
+      ],
+      "address": "1018 Preston Ave at Fannin St (Block 45)",
+      "story1891": "Eight-story 1907 office building by Cooke & Co. sharing Block 45 with the Scanlan Building, directly across Fannin Street from the Stewart Building.",
+      "storyNow": "Preserved intact at 1018 Preston Street in the Main Street Market Square Historic District.",
+      "px": [
+        4324,
+        1777
+      ],
+      "hcad": "0010450000005",
+      "aliases": [
+        "Paul Building",
+        "1018 Preston St"
+      ]
+    },
+    {
+      "id": "chronicle_bldg_1909",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "THE HOUSTON CHRONICLE (10 Stories) & MAJESTIC THEATRE (Block 58)",
+      "title1891": "Houston Chronicle Building (1909) & Majestic Theatre",
+      "status": "vanished",
+      "statusLabel": "Vanished (Demolished 2017)",
+      "lngLat": [
+        -95.363485,
+        29.760968
+      ],
+      "address": "801 Texas Ave at Travis St (Block 58)",
+      "story1891": "Jesse H. Jones built this 10-story reinforced-concrete headquarters for The Houston Chronicle in 1909 at Travis and Texas, directly beside the Majestic vaudeville theatre on Block 58.",
+      "storyNow": "Served as the Chronicle's home for over a century before demolition in 2017 for Texas Tower.",
+      "px": [
+        2521,
+        1680
+      ],
+      "atlasId": "lost_chronicle_building_1909",
+      "featuredChip": true,
+      "aliases": [
+        "Houston Chronicle Building",
+        "Majestic Theatre",
+        "801 Texas Ave"
+      ]
+    },
+    {
+      "id": "houston_post_bldg_1912",
+      "legendKey": "CM",
+      "legendGroup": "lower",
+      "verbatimLegend": "THE HOUSTON POST (SW Corner Travis & Texas, Block 67)",
+      "title1891": "The Houston Post Building (Travis & Texas)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Block 67 Newspaper Row)",
+      "lngLat": [
+        -95.363918,
+        29.760421
+      ],
+      "address": "600-608 Travis St at Texas Ave (Block 67)",
+      "story1891": "Six-story arched masonry headquarters of The Houston Post standing directly across Texas Avenue from its rival, The Houston Chronicle, forming Houston's 1912 newspaper row.",
+      "storyNow": "Later cleared for modern downtown office towers on Block 67.",
+      "px": [
+        2139,
+        1868
+      ],
+      "aliases": [
+        "Houston Post Building",
+        "600 Travis St"
+      ]
+    },
+    {
+      "id": "bristol_hotel_1896",
+      "legendKey": "HT",
+      "legendGroup": "lower",
+      "verbatimLegend": "BRISTOL HOTEL & BRISTOL ANNEX (Capitol & Travis, Block 82)",
+      "title1891": "Bristol Hotel & Annex (1896, Travis & Capitol)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Demolished 1954, Now Bank of America Tower)",
+      "lngLat": [
+        -95.364658,
+        29.759728
+      ],
+      "address": "702-710 Travis St at Capitol Ave (Block 82)",
+      "story1891": "Popular commercial hotel built in 1896 at the southwest corner of Travis and Capitol and expanded with a tall 8-story brick Annex facing Capitol Avenue.",
+      "storyNow": "Demolished in 1954; Block 82 now holds the 35-story Bank of America Tower (800 Capitol).",
+      "px": [
+        1454,
+        2160
+      ],
+      "atlasId": "lost_bristol_hotel_1895",
+      "aliases": [
+        "Bristol Hotel",
+        "Bristol Annex",
+        "702 Travis St"
+      ]
+    },
+    {
+      "id": "city_auditorium_1910",
+      "legendKey": "CV",
+      "legendGroup": "upper",
+      "verbatimLegend": "AUDITORIUM (1910 Municipal Auditorium, Block 65)",
+      "title1891": "Houston City Auditorium (1910, Full Block 65)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Replaced in 1966 by Jones Hall)",
+      "lngLat": [
+        -95.365853,
+        29.761421
+      ],
+      "address": "615 Louisiana St at Texas Ave (Block 65)",
+      "story1891": "Opened in 1910 with seating for 7,000, this full-block municipal auditorium on Louisiana and Texas hosted Houston Symphony concerts, conventions, and civic assemblies for half a century.",
+      "storyNow": "Replaced in 1966 on the same Block 65 footprint by Jesse H. Jones Hall for the Performing Arts.",
+      "px": [
+        1003,
+        1616
+      ],
+      "atlasId": "lost_city_auditorium_1910",
+      "featuredChip": true,
+      "aliases": [
+        "City Auditorium",
+        "Municipal Auditorium",
+        "Jones Hall Site",
+        "615 Louisiana St"
+      ]
+    },
+    {
+      "id": "market_house_1904",
+      "legendKey": "CV",
+      "legendGroup": "upper",
+      "verbatimLegend": "1904 City Hall & Market House (Market Square, Block 34)",
+      "title1891": "1904 Houston City Hall & Market House (Full Block 34)",
+      "status": "vanished",
+      "statusLabel": "Vanished (Demolished 1960, Now Market Square Park)",
+      "lngLat": [
+        -95.362355,
+        29.762632
+      ],
+      "address": "800 Congress Ave (Market Square, Block 34)",
+      "story1891": "Twin-towered brick-and-stone City Hall and public produce market erected in 1904 after the 1901 fire destroyed the 1876 Victorian Market House shown in the 1891 panorama.",
+      "storyNow": "City Hall moved west in 1939 and the Market House burned in 1960; Block 34 is preserved today as Market Square Park.",
+      "px": [
+        3368,
+        1260
+      ],
+      "atlasId": "lost_market_house_1904",
+      "featuredChip": true,
+      "aliases": [
+        "1904 Market House",
+        "City Hall",
+        "Market Square",
+        "800 Congress Ave"
+      ]
+    },
+    {
+      "id": "first_national_bank_1905",
+      "legendKey": "SK",
+      "legendGroup": "upper",
+      "verbatimLegend": "First National Bank Building (201 Main St, Block 21)",
+      "title1891": "First National Bank Building (1905, 201 Main St)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Now Franklin Lofts)",
+      "lngLat": [
+        -95.360144,
+        29.762461
+      ],
+      "address": "201 Main St at Franklin Ave (Block 21)",
+      "story1891": "Eight-story steel-frame bank skyscraper built in 1905 at the southeast corner of Main and Franklin, anchoring the northern financial corridor approaching the new 1912 Main Street Viaduct.",
+      "storyNow": "Still stands at 201 Main Street as The Franklin Lofts.",
+      "px": [
+        4643,
+        1284
+      ],
+      "hcad": "1228970000001",
+      "aliases": [
+        "First National Bank",
+        "Franklin Lofts",
+        "201 Main St"
+      ]
+    },
+    {
+      "id": "sweeney_coombs_1889",
+      "legendKey": "CM",
+      "legendGroup": "survivor",
+      "verbatimLegend": "Sweeney, Coombs & Fredericks Building (301 Main St, Block 32)",
+      "title1891": "Sweeney, Coombs & Fredericks Jewelry Building (1889)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (301 Main St Victorian Turret)",
+      "lngLat": [
+        -95.360709,
+        29.761861
+      ],
+      "address": "301 Main St at Congress Ave (Block 32)",
+      "story1891": "Eugene T. Heiner's 1889 corner-turret jewelry emporium appears in both the 1891 Westyard and 1912 Hopkins & Motter panoramas, bridging Victorian and skyscraper-era Main Street.",
+      "storyNow": "Still stands at 301 Main Street with its distinctive corner turret restored.",
+      "px": [
+        4405,
+        1438
+      ],
+      "hcad": "0010320000005",
+      "aliases": [
+        "Sweeney Coombs & Fredericks",
+        "301 Main St"
+      ]
+    },
+    {
+      "id": "kennedy_bakery_1869",
+      "legendKey": "CM",
+      "legendGroup": "survivor",
+      "verbatimLegend": "Kennedy Steam Bakery (813 Congress Ave, Block 19)",
+      "title1891": "Kennedy Steam Bakery Building (c. 1860-1869)",
+      "status": "survivor",
+      "statusLabel": "Still Standing (Oldest Commercial Building on Site)",
+      "lngLat": [
+        -95.362047,
+        29.763309
+      ],
+      "address": "813 Congress Ave (Facing Market Square, Block 19)",
+      "story1891": "Narrow two-story brick antebellum storefront facing the 1904 Market House across Congress Avenue, surviving unchanged from the 1860s through Houston's 1912 skyscraper boom.",
+      "storyNow": "Protected City of Houston Landmark (long home to La Carafe) overlooking Market Square Park.",
+      "px": [
+        3555,
+        1126
+      ],
+      "hcad": "0010190000002",
+      "aliases": [
+        "Kennedy Bakery",
+        "La Carafe",
+        "813 Congress Ave"
+      ]
+    }
+  ],
+  "churchDirectory": [
+    {
+      "id": "church_1912_christ_church",
+      "denomination": "Episcopal",
+      "name": "Christ Church Cathedral",
+      "location1891": "1117 Texas Ave at Fannin St (Block 55)",
+      "ward": "Third Ward",
+      "spotId": "christ_church_1893",
+      "lngLat": [
+        -95.361048,
+        29.75954
+      ]
+    },
+    {
+      "id": "church_1912_german_lutheran",
+      "denomination": "Lutheran",
+      "name": "First German Evangelical Lutheran Church",
+      "location1891": "516-520 Caroline St at Texas Ave (Block 54)",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.35975,
+        29.75882
+      ]
+    },
+    {
+      "id": "church_1912_shearn_methodist",
+      "denomination": "Methodist Episcopal",
+      "name": "Chas. Shearn Memorial Methodist Church",
+      "location1891": "809-813 Texas Ave (Block 58)",
+      "ward": "Fourth Ward",
+      "lngLat": [
+        -95.36362,
+        29.76092
+      ]
+    },
+    {
+      "id": "church_1912_central_christian",
+      "denomination": "Disciples of Christ",
+      "name": "Central Christian Church",
+      "location1891": "616-618 Caroline St at Capitol Ave (Block 71)",
+      "ward": "Third Ward",
+      "lngLat": [
+        -95.36045,
+        29.7581
+      ]
+    }
+  ]
+}

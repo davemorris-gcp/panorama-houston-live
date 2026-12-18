@@ -1,0 +1,17 @@
+{
+  "eraId": "1873",
+  "sourceMode": "direct",
+  "thumbUrl": "assets/panorama_1873_thumb.jpg",
+  "dziUrl": "assets/panorama_1873.dzi",
+  "tilesUrl": "assets/panorama_1873_files/",
+  "tileSize": 512,
+  "overlap": 1,
+  "format": "jpg",
+  "maxLevel": 14,
+  "size": [
+    9255,
+    7194
+  ],
+  "tileCount": 403,
+  "masterImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Old_map-Houston-1873.jpg"
+}

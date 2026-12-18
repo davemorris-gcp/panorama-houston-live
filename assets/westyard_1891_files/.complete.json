@@ -1,0 +1,17 @@
+{
+  "eraId": "1891",
+  "sourceMode": "iiif",
+  "thumbUrl": "assets/westyard_1891_thumb.jpg",
+  "dziUrl": "assets/westyard_1891.dzi",
+  "tilesUrl": "assets/westyard_1891_files/",
+  "tileSize": 512,
+  "overlap": 1,
+  "format": "jpg",
+  "maxLevel": 14,
+  "size": [
+    12941,
+    8272
+  ],
+  "tileCount": 620,
+  "iiifBaseUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd403:g4034:g4034h:pm009150"
+}

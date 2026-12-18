@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panorama Houston | 1891 Bird's-Eye Explorer &amp; Sanborn Building Atlas</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="vendor/fonts/fonts.css" />
+  <link rel="stylesheet" href="vendor/maplibre-gl.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+  <script src="js/shim/opaqueOriginWorkerBootstrap.js"></script>
+  <script src="assets/offline_manifest.js"></script>
+  <script src="vendor/openseadragon.min.js"></script>
+  <script src="vendor/maplibre-gl.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <span class="era-pill" id="era-mode-pill">1891 Explorer</span>
+        <div class="era-switcher" id="era-switcher" role="group" aria-label="Panorama Era">
+          <button
+            type="button"
+            class="era-switch-btn"
+            data-era="1873"
+            aria-pressed="false"
+            title="Switch to 1873 Augustus Koch Bird's-Eye Panorama"
+          >
+            1873
+          </button>
+          <button
+            type="button"
+            class="era-switch-btn active"
+            data-era="1891"
+            aria-pressed="true"
+            title="Switch to 1891 A. L. Westyard Bird's-Eye Panorama"
+          >
+            1891
+          </button>
+          <button
+            type="button"
+            class="era-switch-btn"
+            data-era="1912"
+            aria-pressed="false"
+            title="Switch to 1912 Hopkins &amp; Motter Panorama (Houston, a Modern City)"
+          >
+            1912
+          </button>
+        </div>
+        <div class="brand-titles">
+          <h1>Panorama Houston</h1>
+          <p id="brand-subtitle" class="sr-only">Hover any block or verified place across A. L. Westyard's 1891 panorama and Sanborn Fire Insurance Atlases</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <span class="search-icon">&#8981;</span>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search block, place, street, or key..."
+          aria-label="Search 1891 verified places, Sanborn blocks, Specials, keys, streets, or churches"
+          autocomplete="off"
+        />
+        <div id="search-dropdown" class="search-dropdown" role="listbox"></div>
+      </div>
+
+      <div class="controls-cluster mode-controls">
+        <button
+          type="button"
+          id="btn-compare-sanborn"
+          class="ctrl-btn sanborn-cta"
+          title="Open synchronized 50/50 Oct 1890 / 1896 Sanborn Fire Insurance Map split view"
+        >
+          Compare Sanborn
+        </button>
+        <button
+          type="button"
+          id="btn-compare-2026"
+          class="ctrl-btn compare-cta"
+          title="Open synchronized 2026 3D Houston skyline split comparison"
+        >
+          Compare 2026
+        </button>
+
+        <div class="sanborn-only-controls" id="sanborn-only-controls">
+          <button type="button" id="btn-sanborn-sync-lock" class="ctrl-btn active" title="Pan 1891 lithograph and Sanborn sheet together">
+            Sync: On
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="subbar">
+      <div class="lens-cluster" id="lens-toolbar" role="toolbar" aria-label="1891 Map Lenses and Tools">
+        <button
+          type="button"
+          id="btn-verified-places"
+          class="ctrl-btn lens-btn gold-active"
+          title="Show or hide verified 1891 landmark and Sanborn place rings (zoom in for storefronts and industrial wings)"
+        >
+          Places (<span id="drawn-building-count-badge">0</span>)
+        </button>
+        <button
+          type="button"
+          id="btn-street-grid"
+          class="ctrl-btn lens-btn"
+          title="Show pixel-locked straight street gutters, 1891 street names, and natural bayous"
+        >
+          Streets
+        </button>
+        <button
+          type="button"
+          id="btn-block-numbers"
+          class="ctrl-btn lens-btn"
+          title="Show Sanborn block outlines and printed block numbers across Downtown and outer wards"
+        >
+          Blocks
+        </button>
+        <button
+          type="button"
+          id="btn-toggle-pins"
+          class="ctrl-btn lens-btn"
+          title="Show or hide 1891 directory key badges (A-Z, a-f)"
+        >
+          1891 Keys
+        </button>
+        <button
+          type="button"
+          id="btn-curate"
+          class="ctrl-btn lens-btn"
+          title="Transcribe names and house numbers from Sanborn sheets, reshape footprints, or export overrides"
+        >
+          Transcribe (<span id="curate-count-badge">0</span>)
+        </button>
+        <div class="split-only-controls" id="split-only-controls">
+          <button type="button" id="btn-sync-lock" class="ctrl-btn lens-btn active" title="Pan and zoom both views together">
+            Sync: On
+          </button>
+          <button type="button" id="btn-survivors" class="ctrl-btn lens-btn gold-active" title="Highlight surviving pre-1892 structures in gold">
+            Survivors (<span id="survivor-count-badge">279</span>)
+          </button>
+          <button type="button" id="btn-ghosts" class="ctrl-btn lens-btn active" title="Show vanished 1891 landmark volumes">
+            Vanished
+          </button>
+        </div>
+      </div>
+
+      <span class="subbar-divider" aria-hidden="true"></span>
+
+      <div class="jump-strip-shell" id="jump-strip-shell">
+        <button
+          type="button"
+          class="jump-scroll-btn jump-scroll-prev"
+          id="btn-jump-scroll-prev"
+          aria-label="Scroll featured landmarks left"
+          title="Scroll featured landmarks left"
+          hidden
+        >
+          &#8249;
+        </button>
+        <nav class="jump-strip" id="jump-strip" aria-label="Featured 1891 Landmarks and Districts">
+          <span class="jump-label">Explore:</span>
+        </nav>
+        <button
+          type="button"
+          class="jump-scroll-btn jump-scroll-next"
+          id="btn-jump-scroll-next"
+          aria-label="Scroll featured landmarks right"
+          title="Scroll featured landmarks right"
+          hidden
+        >
+          &#8250;
+        </button>
+      </div>
+    </div>
+
+    <main class="split-stage single-pane" id="split-stage">
+      <div id="era-error-banner" class="era-error-banner" role="alert" hidden>
+        <span id="era-error-message" class="era-error-message"></span>
+        <div class="era-error-actions">
+          <button type="button" id="btn-era-error-retry" class="mini-btn">Retry</button>
+          <button type="button" id="btn-era-error-dismiss" class="close-btn" title="Dismiss error">&times;</button>
+        </div>
+      </div>
+      <div class="panes-stage" id="panes-stage">
+        <section class="pane" id="left-pane" aria-label="1891 A. L. Westyard Bird's-Eye Lithograph">
+          <div class="pane-header">
+            <div class="pane-badge" id="left-pane-badge" title="A. L. Westyard 1891 Bird's-Eye Lithograph">
+              <span class="pane-badge-year hist" id="left-pane-era-year">1891</span>
+              <div class="pane-badge-text">
+                <div class="pane-badge-title" id="left-pane-title">Bird's-Eye Lithograph</div>
+                <div class="pane-badge-sub">Hover or click any block or place</div>
+              </div>
+            </div>
+            <div class="pane-subcontrols">
+              <button type="button" id="btn-vignettes-osd" class="mini-btn" title="Pan to the 10 lower-border architectural engravings">Engravings</button>
+              <button type="button" id="btn-calibrate" class="mini-btn" aria-expanded="false" title="Filter historic street, bayou, and rail layers">Layers</button>
+              <button type="button" id="btn-reset-osd" class="mini-btn" title="Zoom out to full 1891 drawing">Full</button>
+            </div>
+          </div>
+
+          <div id="osd-viewer"></div>
+          <canvas id="osd-ribbon-canvas"></canvas>
+
+          <div id="osd-reticle" class="sync-reticle">
+            <span class="reticle-tag" id="osd-reticle-tag">1891 Spot</span>
+          </div>
+          <div id="osd-corridor-tip" class="corridor-tooltip">
+            <div class="corridor-tooltip-title" id="osd-tip-title"></div>
+            <div class="corridor-tooltip-sub" id="osd-tip-sub"></div>
+          </div>
+        </section>
+
+        <div class="split-divider" id="split-divider" role="separator" aria-label="Drag to resize split view" title="Drag to resize split view">
+          <div class="split-handle"></div>
+        </div>
+
+        <section class="pane" id="right-pane" aria-label="Comparison Pane">
+          <div class="right-pane-host" id="right-pane-sanborn-wrap" hidden>
+            <div class="pane-header">
+              <div class="pane-badge" id="sanborn-pane-badge">
+                <span class="pane-badge-year sanborn" id="sanborn-pane-year">1890</span>
+                <div class="pane-badge-text">
+                  <div class="pane-badge-title">Sanborn Atlas</div>
+                  <div class="pane-badge-sub" id="sanborn-sheet-readout">Oct 1890 &middot; Upright Text (0 deg)</div>
+                </div>
+              </div>
+              <div class="pane-subcontrols">
+                <select id="sanborn-year-select" class="mini-select" aria-label="Sanborn Atlas Edition" title="Select Sanborn Fire Insurance edition year">
+                  <option value="auto" selected>Auto</option>
+                  <option value="1885">1885</option>
+                  <option value="1890">1890</option>
+                  <option value="1896">1896</option>
+                  <option value="1907">1907</option>
+                </select>
+                <button
+                  type="button"
+                  id="btn-sanborn-rotate"
+                  class="mini-btn"
+                  title="Toggle between upright readable text (0 deg) and matching Westyard's 1891 perspective angle"
+                >
+                  Match Angle
+                </button>
+                <a
+                  id="btn-sanborn-open-loc"
+                  class="mini-btn ext-mini-link"
+                  href="https://www.loc.gov/resource/g4034hm.g4034hm_g085801890/?sp=1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Open full archival sheet on Library of Congress"
+                >
+                  LOC &#8599;
+                </a>
+              </div>
+            </div>
+
+            <div id="sanborn-osd-viewer"></div>
+            <canvas id="sanborn-overlay-canvas"></canvas>
+            <div id="sanborn-load-status" class="sanborn-load-status" hidden aria-live="polite"></div>
+
+            <div class="skyline-legend sanborn-legend">
+              <span class="legend-item"><span class="swatch" style="background:#10b981;"></span>Selected Lot</span>
+              <span class="legend-item"><span class="swatch" style="background:#f59e0b;"></span>City Block</span>
+              <span id="sanborn-quad-quality-badge" class="legend-item sanborn-quality-badge" hidden></span>
+              <span class="legend-item sanborn-legend-hint" id="sanborn-legend-hint">Click any lot to locate on 1891 map</span>
+            </div>
+          </div>
+
+          <div class="right-pane-host" id="right-pane-skyline-wrap" hidden>
+            <div class="pane-header">
+              <div class="pane-badge">
+                <span class="pane-badge-year mod">2026</span>
+                <div class="pane-badge-text">
+                  <div class="pane-badge-title">Modern 3D Skyline</div>
+                  <div class="pane-badge-sub" id="camera-readout">Camera: 175&deg; Bearing, 53&deg; Pitch</div>
+                </div>
+              </div>
+              <div class="pane-subcontrols">
+                <button type="button" id="btn-artist-angle" class="mini-btn active" title="Match Westyard 3D aerial angle">3D Angle</button>
+                <button type="button" id="btn-top-down" class="mini-btn" title="Switch to 2D north-up map">2D North</button>
+                <button type="button" id="btn-satellite" class="mini-btn" title="Toggle satellite imagery">Satellite</button>
+              </div>
+            </div>
+
+            <div id="map-3d"></div>
+            <div id="skyline-load-status" class="sanborn-load-status" hidden aria-live="polite"></div>
+
+            <div id="map-reticle" class="sync-reticle">
+              <span class="reticle-tag" id="map-reticle-tag">2026 Spot</span>
+            </div>
+            <div id="map-corridor-tip" class="corridor-tooltip">
+              <div class="corridor-tooltip-title" id="map-tip-title"></div>
+              <div class="map-corridor-tip-sub corridor-tooltip-sub" id="map-tip-sub"></div>
+            </div>
+
+            <div class="skyline-legend">
+              <span class="legend-item" id="skyline-legend-surviving"><span class="swatch" style="background:#f59e0b;"></span><span id="skyline-legend-surviving-text">Built &le;1891</span></span>
+              <span class="legend-item" id="skyline-legend-vanished"><span class="swatch" style="background:#b83b2a; opacity:0.78;"></span><span id="skyline-legend-vanished-text">Vanished 1891</span></span>
+              <span class="legend-item"><span class="swatch" style="background:#f43f5e;"></span>Renamed/Lost St</span>
+              <span class="legend-item"><span class="swatch" style="background:#06b6d4;"></span>Ghost Bayou</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="calib-drawer" id="calib-drawer" aria-label="Map Layers and Waterways">
+        <div class="calib-head">
+          <h3 class="calib-title">Map Layers &amp; Waterways</h3>
+          <button type="button" class="close-btn" id="btn-close-calib" title="Close Layers">&times;</button>
+        </div>
+
+        <div class="calib-section-label">Historic Street, Bayou &amp; Rail Overlays</div>
+        <div class="filter-checks">
+          <label class="check-row">
+            <input type="checkbox" id="chk-cat-surviving" checked />
+            <span class="line-swatch" style="background:#f59e0b;"></span>
+            <span id="calib-lbl-surviving">Surviving Ruled 1891 Streets</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="chk-cat-changed" checked />
+            <span class="line-swatch" style="background:#f43f5e;"></span>
+            <span>Renamed &amp; Vanished Streets (Frost Town)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="chk-cat-water" checked />
+            <span class="line-swatch" style="background:#06b6d4;"></span>
+            <span id="calib-lbl-water">1891 Natural Bayous &amp; Ghost Oxbows</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="chk-cat-cutoffs" />
+            <span class="line-swatch" style="background:#6366f1;"></span>
+            <span id="calib-lbl-cutoffs">Show 1940s Flood-Control Cutoffs on 1891</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="chk-cat-rail" checked />
+            <span class="line-swatch" style="background:#8b5cf6;"></span>
+            <span id="calib-lbl-rail">1891 Steam Rail Mainlines</span>
+          </label>
+        </div>
+
+        <details class="calib-advanced" id="calib-advanced-details">
+          <summary class="calib-advanced-summary"><span class="calib-advanced-label">Alignment Control Points (<span id="gcp-count-badge">36</span>)</span></summary>
+          <div class="calib-advanced-body">
+            <div class="calib-stats" id="calib-stats-readout">36 Control Points</div>
+            <div class="calib-hint" id="calib-hint">
+              Drag green numbered alignment targets to refine fallback out-of-block bayou &amp; rail projection.
+            </div>
+            <div class="calib-actions">
+              <button type="button" class="calib-btn primary" id="btn-add-gcp">+ Add Control Point</button>
+              <button type="button" class="calib-btn" id="btn-copy-gcps">Copy GCP JSON</button>
+              <button type="button" class="calib-btn" id="btn-reset-gcps">Reset</button>
+            </div>
+          </div>
+        </details>
+      </aside>
+
+      <aside class="curate-drawer" id="curate-drawer" aria-label="1891 Building Transcription Editor">
+        <div class="calib-head">
+          <h3 class="calib-title">Transcribe &amp; Annotate from Sanborn</h3>
+          <button type="button" class="close-btn" id="btn-close-curate" title="Close Transcription Editor">&times;</button>
+        </div>
+        <div class="calib-stats" id="curate-stats-readout">0 Curated Overrides Saved</div>
+        <div class="curate-target-readout" id="curate-target-id">Click any verified place on the 1891 print to edit, or click + Pin Circle</div>
+
+        <div class="curate-form">
+          <label class="curate-field">
+            <span>Historic Name / Occupancy (from Sanborn)</span>
+            <input type="text" id="curate-input-title" placeholder="e.g., Kennedy Steam Bakery / Machine Shop" />
+          </label>
+          <label class="curate-field">
+            <span id="curate-addr-label">1890 / 1891 Street Number &amp; Street</span>
+            <input type="text" id="curate-input-addr" placeholder="e.g., 1890 No. 25 Franklin Ave (Block 21)" />
+          </label>
+          <label class="curate-field">
+            <span>Architectural Nature / Sanborn Material</span>
+            <input type="text" id="curate-input-nature" placeholder="e.g., 2-Story Brick Storefront" />
+          </label>
+          <label class="curate-field curate-radius-field">
+            <span>Circle Target Radius (<span id="curate-radius-readout">18 px</span>)</span>
+            <input type="range" id="curate-input-radius" min="8" max="80" step="1" value="18" />
+          </label>
+          <div class="curate-row-2">
+            <label class="curate-field">
+              <span>Provenance Tier</span>
+              <select id="curate-select-tier">
+                <option value="1">Tier 1: Verified Landmark</option>
+                <option value="2">Tier 2: Archival Match</option>
+                <option value="3">Tier 3: Sanborn Lot Occupancy</option>
+              </select>
+            </label>
+            <label class="curate-field">
+              <span>2026 Fate</span>
+              <select id="curate-select-status">
+                <option value="survivor">Still Standing</option>
+                <option value="vanished">Vanished</option>
+                <option value="replaced_historic">Replaced Historic</option>
+                <option value="redeveloped">Redeveloped Lot</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="calib-actions">
+          <button type="button" class="calib-btn primary" id="btn-curate-save">Save Override</button>
+          <button type="button" class="calib-btn" id="btn-curate-pin-circle">+ Pin Circle</button>
+          <button type="button" class="calib-btn" id="btn-curate-reshape">Reshape Corners</button>
+          <button type="button" class="calib-btn" id="btn-curate-draw-new">+ Draw Polygon</button>
+        </div>
+        <div class="calib-actions">
+          <button type="button" class="calib-btn" id="btn-curate-export">Copy Curation JSON</button>
+          <button type="button" class="calib-btn" id="btn-curate-reset">Reset Overrides</button>
+        </div>
+        <div class="curate-feedback" id="curate-feedback-msg"></div>
+      </aside>
+
+      <aside class="context-card" id="context-card" aria-live="polite">
+        <button
+          type="button"
+          class="sheet-handle-bar"
+          id="btn-ctx-sheet-handle"
+          aria-label="Expand or collapse details sheet"
+          title="Tap to expand or collapse details"
+        >
+          <span class="sheet-handle-pill" aria-hidden="true"></span>
+        </button>
+        <div class="context-header">
+          <div class="context-header-main">
+            <div class="context-eyebrow">
+              <span class="status-pill survivor" id="ctx-pill">Verified 1891 Landmark</span>
+              <span class="context-eyebrow-meta">
+                <span class="ward-pill" id="ctx-ward-pill" style="display:none;"></span>
+                <span class="coord-pill" id="ctx-address">202 Travis St</span>
+              </span>
+            </div>
+            <h2 class="context-title" id="ctx-title">Houston Cotton Exchange Building (1884)</h2>
+          </div>
+          <div class="context-header-actions">
+            <button type="button" class="mini-btn ctx-collapse-btn" id="btn-collapse-ctx" title="Collapse dossier into a compact bar so maps take full width" aria-expanded="true">Hide</button>
+            <button type="button" class="mini-btn" id="btn-edit-building-ctx" title="Transcribe exact house number &amp; occupancy from Sanborn">Edit / Transcribe</button>
+            <button type="button" class="close-btn" id="btn-close-ctx" title="Close dossier">&times;</button>
+          </div>
+        </div>
+
+        <div class="context-body">
+          <div class="ctx-corner-hint" id="ctx-corner-hint" style="display:none;"></div>
+          <div class="ctx-unlabeled-callout" id="ctx-unlabeled-callout" style="display:none;"></div>
+          <div class="ctx-sanborn-details" id="ctx-sanborn-details" style="display:none;"></div>
+          <div class="ctx-block-places" id="ctx-block-places" style="display:none;"></div>
+
+          <div class="dual-loupe-row">
+            <div class="loupe-box">
+              <button type="button" class="loupe-trigger" id="loupe-trigger-btn" title="Click to enlarge 1891 bird's-eye lithograph crop">
+                <img id="loupe-img" class="loupe-img" alt="1891 Bird's-Eye Lithograph Detail Crop" referrerpolicy="no-referrer" decoding="async" />
+                <span id="loupe-status-overlay" class="loupe-status-overlay" aria-hidden="true"></span>
+                <span id="loupe-target-ring" class="loupe-target-ring" style="display:none;"></span>
+              </button>
+              <div class="loupe-caption" id="loupe-caption">1891 Bird's-Eye Detail</div>
+            </div>
+
+            <div class="loupe-box sanborn-loupe-box" id="sanborn-loupe-wrap">
+              <button type="button" class="loupe-trigger" id="sanborn-loupe-trigger-btn" title="Click to enlarge Sanborn Fire Insurance Map crop">
+                <img id="sanborn-loupe-img" class="loupe-img sanborn-loupe-img" alt="Sanborn Fire Insurance Map Detail Crop" referrerpolicy="no-referrer" decoding="async" />
+                <span id="sanborn-loupe-status-overlay" class="loupe-status-overlay" aria-hidden="true"></span>
+                <span id="sanborn-loupe-ring" class="loupe-target-ring sanborn-ring" style="display:none;"></span>
+              </button>
+              <div class="loupe-caption sanborn-caption" id="sanborn-loupe-caption">Oct 1890 Sanborn Sheet</div>
+            </div>
+          </div>
+
+          <div class="sanborn-corroborate-bar" id="ctx-sanborn-actions">
+            <button type="button" class="sanborn-split-btn" id="btn-ctx-compare-sanborn" title="Open interactive 50/50 Sanborn split view synced to this exact block &amp; lot">
+              Compare Side-by-Side
+            </button>
+            <div class="sanborn-year-pills" id="ctx-sanborn-year-pills"></div>
+            <a
+              id="btn-ctx-loc-sheet"
+              class="sanborn-pill"
+              href="https://www.loc.gov/resource/g4034hm.g4034hm_g085801890/?sp=1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LOC Sheet &#8599;
+            </a>
+          </div>
+
+          <div class="context-grid">
+            <div class="era-col">
+              <div>
+                <div class="era-col-head" id="ctx-hist-col-head">In the 1891 Drawing &amp; Sanborn Record</div>
+                <div class="era-col-body" id="ctx-hist-body"></div>
+              </div>
+              <div class="era-links" id="ctx-hist-links"></div>
+            </div>
+            <div class="era-col">
+              <div>
+                <div class="era-col-head">At This Location in 2026</div>
+                <div class="era-col-body" id="ctx-mod-body"></div>
+              </div>
+              <div class="era-links" id="ctx-mod-links"></div>
+            </div>
+          </div>
+          <div class="bayou-explainer" id="ctx-bayou-explainer"></div>
+          <div class="archival-strip" id="ctx-archival-strip"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="iiif-lightbox" id="iiif-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged Archival Detail">
+    <div class="iiif-lightbox-dialog">
+      <div class="iiif-lightbox-stage" id="iiif-lightbox-stage">
+        <div class="iiif-lightbox-media">
+          <img id="iiif-lightbox-preview" class="iiif-lightbox-preview" alt="" aria-hidden="true" />
+          <img id="iiif-lightbox-img" class="iiif-lightbox-img" alt="Enlarged Archival Engraving or Sanborn Crop" />
+          <span id="iiif-lightbox-ring" class="loupe-target-ring lightbox-ring" style="display:none;"></span>
+        </div>
+        <span id="iiif-lightbox-status" class="iiif-lightbox-status" style="display:none;"></span>
+      </div>
+      <div class="iiif-lightbox-bar">
+        <span class="iiif-lightbox-caption" id="iiif-lightbox-caption"></span>
+        <div class="iiif-lightbox-actions">
+          <button type="button" class="sanborn-split-btn lightbox-compare-btn" id="btn-lightbox-compare-sanborn" style="display:none;">
+            Open Interactive Split View
+          </button>
+          <a
+            id="btn-lightbox-loc-link"
+            class="sanborn-pill"
+            href="https://www.loc.gov/resource/g4034hm.g4034hm_g085801890/?sp=1"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="display:none;"
+          >
+            Archival Source &#8599;
+          </a>
+          <button type="button" class="close-btn" id="btn-close-lightbox" title="Close enlarged view">&times;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
