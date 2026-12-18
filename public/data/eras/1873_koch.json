@@ -57,8 +57,8 @@
       "id": "main_commerce",
       "label": "Main St & Commerce St",
       "px": [
-        4344,
-        4658
+        4306,
+        4645
       ],
       "lngLat": [
         -95.359584,
@@ -69,8 +69,8 @@
       "id": "main_congress",
       "label": "Main St & Congress Ave",
       "px": [
-        4714,
-        4265
+        4727,
+        4264
       ],
       "lngLat": [
         -95.360771,
@@ -81,8 +81,8 @@
       "id": "main_texas",
       "label": "Main St & Texas Ave",
       "px": [
-        5372,
-        3677
+        5365,
+        3685
       ],
       "lngLat": [
         -95.362551,
@@ -189,8 +189,8 @@
       "id": "crawford_commerce",
       "label": "Crawford St & Commerce St (Gas Works)",
       "px": [
-        2661,
-        4029
+        2665,
+        4019
       ],
       "lngLat": [
         -95.354433,
@@ -201,8 +201,8 @@
       "id": "crawford_texas",
       "label": "Crawford St & Texas Ave (Annunciation)",
       "px": [
-        3668,
-        3111
+        3670,
+        3102
       ],
       "lngLat": [
         -95.3574,
@@ -273,8 +273,8 @@
       "id": "travis_congress",
       "label": "Travis St & Congress Ave (Market Sq)",
       "px": [
-        5036,
-        4396
+        5046,
+        4385
       ],
       "lngLat": [
         -95.36163,
@@ -309,8 +309,8 @@
       "id": "milam_texas",
       "label": "Milam St & Texas Ave",
       "px": [
-        6044,
-        3912
+        6033,
+        3916
       ],
       "lngLat": [
         -95.364268,
@@ -333,8 +333,8 @@
       "id": "louisiana_texas",
       "label": "Louisiana St & Texas Ave",
       "px": [
-        6389,
-        4028
+        6363,
+        4030
       ],
       "lngLat": [
         -95.365127,
@@ -1675,8 +1675,8 @@
       "story1891": "Architectural stonecutting and monument yard operated by T. E. Byrnes right across Congress Avenue from Courthouse Square.",
       "storyNow": "Replaced by multi-story brick commercial blocks along Congress Avenue by the 1880s.",
       "px": [
-        4223,
-        4227
+        4164,
+        4188
       ],
       "aliases": [
         "Marble Yard T. E. Byrnes",
