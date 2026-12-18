@@ -189,7 +189,7 @@
       "id": "crawford_commerce",
       "label": "Crawford St & Commerce St (Gas Works)",
       "px": [
-        2660,
+        2665,
         4019
       ],
       "lngLat": [
@@ -201,8 +201,8 @@
       "id": "crawford_texas",
       "label": "Crawford St & Texas Ave (Annunciation)",
       "px": [
-        3670,
-        3102
+        3675,
+        3104
       ],
       "lngLat": [
         -95.3574,
@@ -213,8 +213,8 @@
       "id": "crawford_mckinney",
       "label": "Crawford St & McKinney Ave",
       "px": [
-        4325,
-        2496
+        4330,
+        2500
       ],
       "lngLat": [
         -95.359773,
@@ -225,8 +225,8 @@
       "id": "chenevert_congress",
       "label": "Chenevert St & Congress Ave",
       "px": [
-        2462,
-        3391
+        2480,
+        3400
       ],
       "lngLat": [
         -95.353903,
@@ -237,7 +237,7 @@
       "id": "chartres_franklin",
       "label": "Chartres St & Franklin Ave",
       "px": [
-        1684,
+        1705,
         3332
       ],
       "lngLat": [
@@ -249,8 +249,8 @@
       "id": "chartres_mckinney",
       "label": "Chartres St & McKinney Ave",
       "px": [
-        3110,
-        2149
+        3190,
+        2145
       ],
       "lngLat": [
         -95.35634,
@@ -261,8 +261,8 @@
       "id": "wbroadway_congress",
       "label": "W. Broadway & Congress Ave",
       "px": [
-        1266,
-        2918
+        1295,
+        2920
       ],
       "lngLat": [
         -95.350469,
@@ -393,8 +393,8 @@
       "id": "fw_5th_washington",
       "label": "Washington Ave & 5th St (H&TC Depot)",
       "px": [
-        5540,
-        5164
+        5542,
+        5235
       ],
       "lngLat": [
         -95.36219,
@@ -405,8 +405,8 @@
       "id": "fw_8th_washington",
       "label": "Washington Ave & 8th St (First Ward)",
       "px": [
-        6755,
-        5263
+        6765,
+        5326
       ],
       "lngLat": [
         -95.36525,
@@ -417,8 +417,8 @@
       "id": "fw_10th_washington",
       "label": "Washington Ave & 10th St (First Ward)",
       "px": [
-        7504,
-        5334
+        7525,
+        5382
       ],
       "lngLat": [
         -95.36729,
@@ -429,8 +429,8 @@
       "id": "fifth_william_third",
       "label": "William St & Third St (Fifth Ward)",
       "px": [
-        2970,
-        5938
+        2520,
+        6050
       ],
       "lngLat": [
         -95.35339,
@@ -441,8 +441,8 @@
       "id": "main_pease",
       "label": "Main St & Pease Ave",
       "px": [
-        7250,
-        2010
+        7242,
+        2056
       ],
       "lngLat": [
         -95.369078,
@@ -453,8 +453,8 @@
       "id": "main_gray",
       "label": "Main St & Gray Ave",
       "px": [
-        7707,
-        1609
+        7728,
+        1622
       ],
       "lngLat": [
         -95.371451,
@@ -465,8 +465,8 @@
       "id": "crawford_jefferson",
       "label": "Crawford St & Jefferson Ave",
       "px": [
-        5681,
-        1484
+        5615,
+        1495
       ],
       "lngLat": [
         -95.36452,
@@ -477,8 +477,8 @@
       "id": "milam_jefferson",
       "label": "Milam St & Jefferson Ave",
       "px": [
-        8004,
-        2110
+        8018,
+        2145
       ],
       "lngLat": [
         -95.371388,
@@ -489,8 +489,8 @@
       "id": "wo_confluence",
       "label": "Allen's Landing (White Oak & Buffalo Bayou Confluence)",
       "px": [
-        3880,
-        5030
+        3810,
+        5020
       ],
       "lngLat": [
         -95.35862,
@@ -501,8 +501,8 @@
       "id": "wo_htc_bridge",
       "label": "H&TC R.R. Wooden Bridge over White Oak Bayou",
       "px": [
-        3660,
-        5190
+        3545,
+        5175
       ],
       "lngLat": [
         -95.3578,
@@ -513,8 +513,8 @@
       "id": "wo_montgomery_bridge",
       "label": "Montgomery Ave Bridge over White Oak Bayou",
       "px": [
-        3380,
-        5660
+        3415,
+        5750
       ],
       "lngLat": [
         -95.3586,
@@ -525,8 +525,8 @@
       "id": "wo_wooded_loop",
       "label": "White Oak Bayou Wooded Curve Above City Hall Oval",
       "px": [
-        4080,
-        5860
+        4020,
+        5940
       ],
       "lngLat": [
         -95.35958,
@@ -537,8 +537,8 @@
       "id": "wo_first_ward_bend",
       "label": "White Oak Bayou Bend North of First Ward",
       "px": [
-        4820,
-        5750
+        4760,
+        5820
       ],
       "lngLat": [
         -95.36102,
@@ -555,6 +555,186 @@
       "lngLat": [
         -95.36473,
         29.77194
+      ]
+    },
+    {
+      "id": "wo_compress_bend",
+      "label": "White Oak Bayou Bend West of Compress",
+      "px": [
+        3170,
+        5400
+      ],
+      "lngLat": [
+        -95.35785,
+        29.76645
+      ]
+    },
+    {
+      "id": "bb_diana_wharf",
+      "label": "Buffalo Bayou Steamboat Diana Wharf",
+      "px": [
+        3520,
+        4710
+      ],
+      "lngLat": [
+        -95.3574,
+        29.7634
+      ]
+    },
+    {
+      "id": "bb_san_jacinto_wharf",
+      "label": "Buffalo Bayou East Commercial Wharf",
+      "px": [
+        2950,
+        4420
+      ],
+      "lngLat": [
+        -95.3556,
+        29.76235
+      ]
+    },
+    {
+      "id": "bb_tugboat_bend",
+      "label": "Buffalo Bayou Frost Town Bend",
+      "px": [
+        2120,
+        4250
+      ],
+      "lngLat": [
+        -95.35347,
+        29.76223
+      ]
+    },
+    {
+      "id": "bb_htc_truss_bridge",
+      "label": "Buffalo Bayou H&TC Iron Truss Bridge",
+      "px": [
+        1670,
+        4960
+      ],
+      "lngLat": [
+        -95.35362,
+        29.76378
+      ]
+    },
+    {
+      "id": "bb_bagby_steamboat",
+      "label": "Buffalo Bayou Steamboat T.M. Bagby Bend",
+      "px": [
+        1220,
+        5380
+      ],
+      "lngLat": [
+        -95.35342,
+        29.76575
+      ]
+    },
+    {
+      "id": "bb_frost_east_exit",
+      "label": "Buffalo Bayou East Channel Exit",
+      "px": [
+        480,
+        5470
+      ],
+      "lngLat": [
+        -95.3514,
+        29.76528
+      ]
+    },
+    {
+      "id": "bb_phoenix_bend",
+      "label": "Buffalo Bayou Bend at Phoenix Iron Works",
+      "px": [
+        6600,
+        4460
+      ],
+      "lngLat": [
+        -95.36446,
+        29.76459
+      ]
+    },
+    {
+      "id": "bb_sabine_mid",
+      "label": "Buffalo Bayou Mid-Bend West of Sabine",
+      "px": [
+        7250,
+        4430
+      ],
+      "lngLat": [
+        -95.36729,
+        29.76321
+      ]
+    },
+    {
+      "id": "bb_sabine_north_loop",
+      "label": "Buffalo Bayou Horseshoe Bend South of Fourth Ward",
+      "px": [
+        8140,
+        4685
+      ],
+      "lngLat": [
+        -95.36965,
+        29.76348
+      ]
+    },
+    {
+      "id": "bb_fourth_ward_loop",
+      "label": "Buffalo Bayou Fourth Ward Turn",
+      "px": [
+        8365,
+        4450
+      ],
+      "lngLat": [
+        -95.37076,
+        29.76267
+      ]
+    },
+    {
+      "id": "bb_far_west_exit",
+      "label": "Buffalo Bayou West Channel Exit",
+      "px": [
+        8480,
+        4100
+      ],
+      "lngLat": [
+        -95.37242,
+        29.76151
+      ]
+    },
+    {
+      "id": "bb_west_margin",
+      "label": "Buffalo Bayou West Print Edge",
+      "px": [
+        8960,
+        3780
+      ],
+      "lngLat": [
+        -95.3755,
+        29.7613
+      ]
+    },
+    {
+      "id": "frost_vine_center",
+      "label": "Frost Town Vine St & Frost St",
+      "px": [
+        872,
+        4724
+      ],
+      "lngLat": [
+        -95.3522,
+        29.7634
+      ]
+    },
+    {
+      "id": "fourth_san_felipe_heiner",
+      "label": "Fourth Ward San Felipe Rd & Heiner St",
+      "px": [
+        8370,
+        3098
+      ],
+      "lngLat": [
+        -95.3738,
+        29.7586
       ]
     }
   ],
