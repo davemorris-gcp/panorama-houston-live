@@ -54,7 +54,7 @@
       "label": "Main St & Walker Ave (Bender Hotel / Beatty Corner)",
       "px": [
         1235,
-        3600
+        3655
       ],
       "lngLat": [
         -95.364331,
@@ -66,7 +66,7 @@
       "label": "Main St & Rusk Ave (Carter Building Corner)",
       "px": [
         2065,
-        2975
+        3045
       ],
       "lngLat": [
         -95.363738,
@@ -78,7 +78,7 @@
       "label": "Main St & Capitol Ave (Texas Co. / Stowers Corner)",
       "px": [
         2745,
-        2480
+        2525
       ],
       "lngLat": [
         -95.363144,
@@ -89,8 +89,8 @@
       "id": "main_texas",
       "label": "Main St & Texas Ave (Rice Hotel / Binz Corner)",
       "px": [
-        3295,
-        2090
+        3300,
+        2095
       ],
       "lngLat": [
         -95.362551,
@@ -162,7 +162,7 @@
       "label": "Fannin St & Rusk Ave",
       "px": [
         3145,
-        3500
+        3570
       ],
       "lngLat": [
         -95.362879,
@@ -173,8 +173,8 @@
       "id": "fannin_capitol",
       "label": "Fannin St & Capitol Ave (Burnett Hotel Corner)",
       "px": [
-        3635,
-        2905
+        3630,
+        2955
       ],
       "lngLat": [
         -95.362286,
@@ -185,8 +185,8 @@
       "id": "fannin_texas",
       "label": "Fannin St & Texas Ave (Christ Church / Interurban)",
       "px": [
-        4045,
-        2375
+        4050,
+        2400
       ],
       "lngLat": [
         -95.361693,
@@ -221,8 +221,8 @@
       "id": "sanjac_capitol",
       "label": "San Jacinto St & Capitol Ave (1911 Federal Building)",
       "px": [
-        4635,
-        3235
+        4520,
+        3310
       ],
       "lngLat": [
         -95.361427,
@@ -233,7 +233,7 @@
       "id": "sanjac_texas",
       "label": "San Jacinto St & Texas Ave",
       "px": [
-        4855,
+        4820,
         2600
       ],
       "lngLat": [
@@ -245,8 +245,8 @@
       "id": "sanjac_preston",
       "label": "San Jacinto St & Preston Ave (Courthouse SE)",
       "px": [
-        5185,
-        1775
+        5200,
+        1785
       ],
       "lngLat": [
         -95.359647,
@@ -257,8 +257,8 @@
       "id": "travis_rusk",
       "label": "Travis St & Rusk Ave",
       "px": [
-        1320,
-        2555
+        1355,
+        2605
       ],
       "lngLat": [
         -95.364596,
@@ -269,8 +269,8 @@
       "id": "travis_capitol",
       "label": "Travis St & Capitol Ave (Bristol Hotel Corner)",
       "px": [
-        1995,
-        2145
+        2015,
+        2195
       ],
       "lngLat": [
         -95.364003,
@@ -281,8 +281,8 @@
       "id": "travis_texas",
       "label": "Travis St & Texas Ave (Chronicle / Post Corner)",
       "px": [
-        2555,
-        1835
+        2570,
+        1855
       ],
       "lngLat": [
         -95.36341,
@@ -317,8 +317,8 @@
       "id": "milam_capitol",
       "label": "Milam St & Capitol Ave",
       "px": [
-        1365,
-        1890
+        1425,
+        1945
       ],
       "lngLat": [
         -95.364861,
@@ -329,8 +329,8 @@
       "id": "milam_texas",
       "label": "Milam St & Texas Ave",
       "px": [
-        1930,
-        1630
+        1960,
+        1665
       ],
       "lngLat": [
         -95.364268,
@@ -353,8 +353,8 @@
       "id": "louisiana_texas",
       "label": "Louisiana St & Texas Ave (City Auditorium NE)",
       "px": [
-        1400,
-        1465
+        1415,
+        1475
       ],
       "lngLat": [
         -95.365127,

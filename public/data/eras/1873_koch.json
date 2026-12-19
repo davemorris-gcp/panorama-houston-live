@@ -261,8 +261,8 @@
       "id": "wbroadway_congress",
       "label": "W. Broadway & Congress Ave",
       "px": [
-        1263,
-        2913
+        1300,
+        2935
       ],
       "lngLat": [
         -95.350469,
@@ -393,8 +393,8 @@
       "id": "fw_5th_washington",
       "label": "Washington Ave & 5th St (H&TC Depot)",
       "px": [
-        5560,
-        5198
+        5590,
+        5118
       ],
       "lngLat": [
         -95.36219,
@@ -405,8 +405,8 @@
       "id": "fw_8th_washington",
       "label": "Washington Ave & 8th St (First Ward)",
       "px": [
-        6785,
-        5272
+        6755,
+        5232
       ],
       "lngLat": [
         -95.36525,
@@ -417,8 +417,8 @@
       "id": "fw_10th_washington",
       "label": "Washington Ave & 10th St (First Ward)",
       "px": [
-        7545,
-        5338
+        7535,
+        5332
       ],
       "lngLat": [
         -95.36729,
@@ -441,8 +441,8 @@
       "id": "main_pease",
       "label": "Main St & Pease Ave",
       "px": [
-        7255,
-        2019
+        7235,
+        2030
       ],
       "lngLat": [
         -95.369078,
@@ -453,8 +453,8 @@
       "id": "main_gray",
       "label": "Main St & Gray Ave",
       "px": [
-        7708,
-        1610
+        7820,
+        1515
       ],
       "lngLat": [
         -95.371451,
@@ -465,8 +465,8 @@
       "id": "crawford_jefferson",
       "label": "Crawford St & Jefferson Ave",
       "px": [
-        5676,
-        1474
+        5430,
+        1605
       ],
       "lngLat": [
         -95.36452,
@@ -477,8 +477,8 @@
       "id": "milam_jefferson",
       "label": "Milam St & Jefferson Ave",
       "px": [
-        7986,
-        2102
+        8005,
+        2025
       ],
       "lngLat": [
         -95.371388,
