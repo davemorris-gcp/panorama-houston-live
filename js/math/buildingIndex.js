@@ -247,7 +247,18 @@ export function formatStreetDisplayLabel(
  * Permute a 4-vertex quad cyclically/reflectively so `[0, 1, 2, 3]` corresponds 1:1 to
  * geographic `[NW, NE, SE, SW]` corners according to `quadLngLat` (`[lng, lat]`).
  */
-export function alignQuadToGeographicCardinalOrder(quad, quadLngLat) {
+const TARGET_EDGE_ANGLES = Object.freeze([
+  0, // NW->NE: East
+  -0.5 * Math.PI, // NE->SE: South
+  Math.PI, // SE->SW: West
+  0.5 * Math.PI, // SW->NW: North
+]);
+
+export function getBlockGridAzimuthDeg(blk) {
+  return blk && blk.district === "borden_south" ? 35 : 0;
+}
+
+export function alignQuadToGeographicCardinalOrder(quad, quadLngLat, { gridAzimuthDeg = 0 } = {}) {
   if (!Array.isArray(quad) || quad.length < 4 || !Array.isArray(quadLngLat) || quadLngLat.length < 4) {
     return Array.isArray(quad) ? quad.slice(0, 4) : [];
   }
@@ -265,18 +276,40 @@ export function alignQuadToGeographicCardinalOrder(quad, quadLngLat) {
     geoArea2 += ptsEn[i][0] * ptsEn[nxt][1] - ptsEn[nxt][0] * ptsEn[i][1];
   }
   const order = geoArea2 <= 0 ? [0, 1, 2, 3] : [0, 3, 2, 1];
-  const angles = order.map((idx) => Math.atan2(ptsEn[idx][1], ptsEn[idx][0]));
+  const azDeg = Number.isFinite(Number(gridAzimuthDeg)) ? Number(gridAzimuthDeg) : 0;
 
   let bestShift = 0;
   let bestScore = -Infinity;
-  for (let shift = 0; shift < 4; shift++) {
-    let score = 0;
-    for (let m = 0; m < 4; m++) {
-      score += Math.cos(angles[(shift + m) % 4] - TARGET_CARDINAL_ANGLES[m]);
+  if (Math.abs(azDeg) > 1e-6) {
+    // Aspect-ratio-invariant edge-direction scoring rotated clockwise by gridAzimuthDeg
+    // (eliminates 90-degree corner-azimuth flips on elongated/bayou-trimmed Borden blocks).
+    const rotRad = (azDeg * Math.PI) / 180;
+    const edgeAngles = [0, 1, 2, 3].map((k) => {
+      const p0 = ptsEn[order[k]];
+      const p1 = ptsEn[order[(k + 1) % 4]];
+      return Math.atan2(p1[1] - p0[1], p1[0] - p0[0]);
+    });
+    for (let shift = 0; shift < 4; shift++) {
+      let score = 0;
+      for (let m = 0; m < 4; m++) {
+        score += Math.cos(edgeAngles[(shift + m) % 4] - (TARGET_EDGE_ANGLES[m] - rotRad));
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        bestShift = shift;
+      }
     }
-    if (score > bestScore) {
-      bestScore = score;
-      bestShift = shift;
+  } else {
+    const angles = order.map((idx) => Math.atan2(ptsEn[idx][1], ptsEn[idx][0]));
+    for (let shift = 0; shift < 4; shift++) {
+      let score = 0;
+      for (let m = 0; m < 4; m++) {
+        score += Math.cos(angles[(shift + m) % 4] - TARGET_CARDINAL_ANGLES[m]);
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        bestShift = shift;
+      }
     }
   }
   return [0, 1, 2, 3].map((m) => {
@@ -303,7 +336,9 @@ export function inferBlockFaceForPoint(blk, px, py, hintFace = "") {
   if (!Number.isFinite(px) || !Number.isFinite(py)) {
     return faceKeys.length > 0 ? faceKeys[0].toUpperCase() : "N";
   }
-  const canonQuad = alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat);
+  const canonQuad = alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat, {
+    gridAzimuthDeg: getBlockGridAzimuthDeg(blk),
+  });
   let bestAllowedFace = "";
   let bestAllowedDistSq = Infinity;
   let bestAnyFace = "";

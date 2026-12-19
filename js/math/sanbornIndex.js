@@ -50,6 +50,7 @@ import {
   computePolygonBounds,
   evalBilinearQuad,
   extrapolateBlockQuadPx,
+  getBlockGridAzimuthDeg,
   invertBilinearQuad,
   isValidSanbornPointTuple,
   minDistSqToPolygonEdges,
@@ -573,7 +574,12 @@ export function createSanbornIndex({
     if (typeof blk.bordenBlock === "number" && !blockByBorden.has(blk.bordenBlock)) {
       blockByBorden.set(blk.bordenBlock, blk);
     }
-    canonicalPanoQuads.set(blk.id, alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat));
+    canonicalPanoQuads.set(
+      blk.id,
+      alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat, {
+        gridAzimuthDeg: getBlockGridAzimuthDeg(blk),
+      })
+    );
     for (let k = 0; k < Math.min(4, blk.quadPx.length, blk.quadLngLat.length); k++) {
       const ll = blk.quadLngLat[k];
       const pq = blk.quadPx[k];
@@ -1209,7 +1215,10 @@ export function createSanbornIndex({
     let sptUv = null;
     if (blk) {
       canonPanoQuad =
-        canonicalPanoQuads.get(blk.id) || alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat);
+        canonicalPanoQuads.get(blk.id) ||
+        alignQuadToGeographicCardinalOrder(blk.quadPx, blk.quadLngLat, {
+          gridAzimuthDeg: getBlockGridAzimuthDeg(blk),
+        });
       const sptQuad = validSpt ? getSheetBlockQuad(validSpt.sheet, blk.id) : null;
       sptUv =
         Array.isArray(sptQuad) && validSpt
@@ -1263,7 +1272,9 @@ export function createSanbornIndex({
       const effBlk = (isSp && effSpecial?.blockId && blockById.get(effSpecial.blockId)) || blk;
       const effCanonPanoQuad = effBlk
         ? canonicalPanoQuads.get(effBlk.id) ||
-          alignQuadToGeographicCardinalOrder(effBlk.quadPx, effBlk.quadLngLat)
+          alignQuadToGeographicCardinalOrder(effBlk.quadPx, effBlk.quadLngLat, {
+            gridAzimuthDeg: getBlockGridAzimuthDeg(effBlk),
+          })
         : canonPanoQuad;
       const sanbornQuad = chosenStep.sanbornQuad;
       const sanbornPolygon = chosenStep.sanbornPolygon || null;
