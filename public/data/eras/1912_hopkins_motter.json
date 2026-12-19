@@ -162,7 +162,7 @@
       "label": "Fannin St & Rusk Ave",
       "px": [
         3145,
-        3570
+        3595
       ],
       "lngLat": [
         -95.362879,
@@ -174,7 +174,7 @@
       "label": "Fannin St & Capitol Ave (Burnett Hotel Corner)",
       "px": [
         3630,
-        2955
+        2972
       ],
       "lngLat": [
         -95.362286,
@@ -245,8 +245,8 @@
       "id": "sanjac_preston",
       "label": "San Jacinto St & Preston Ave (Courthouse SE)",
       "px": [
-        5200,
-        1785
+        5175,
+        1800
       ],
       "lngLat": [
         -95.359647,
@@ -269,8 +269,8 @@
       "id": "travis_capitol",
       "label": "Travis St & Capitol Ave (Bristol Hotel Corner)",
       "px": [
-        2015,
-        2195
+        2045,
+        2222
       ],
       "lngLat": [
         -95.364003,
@@ -317,8 +317,8 @@
       "id": "milam_capitol",
       "label": "Milam St & Capitol Ave",
       "px": [
-        1425,
-        1945
+        1450,
+        1972
       ],
       "lngLat": [
         -95.364861,

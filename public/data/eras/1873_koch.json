@@ -201,8 +201,8 @@
       "id": "crawford_texas",
       "label": "Crawford St & Texas Ave (Annunciation)",
       "px": [
-        3670,
-        3102
+        3601,
+        3172
       ],
       "lngLat": [
         -95.3574,
@@ -213,8 +213,8 @@
       "id": "crawford_mckinney",
       "label": "Crawford St & McKinney Ave",
       "px": [
-        4316,
-        2496
+        4330,
+        2492
       ],
       "lngLat": [
         -95.359773,
@@ -261,8 +261,8 @@
       "id": "wbroadway_congress",
       "label": "W. Broadway & Congress Ave",
       "px": [
-        1300,
-        2935
+        1319,
+        3071
       ],
       "lngLat": [
         -95.350469,
@@ -393,8 +393,8 @@
       "id": "fw_5th_washington",
       "label": "Washington Ave & 5th St (H&TC Depot)",
       "px": [
-        5590,
-        5118
+        5610,
+        5148
       ],
       "lngLat": [
         -95.36219,
@@ -406,7 +406,7 @@
       "label": "Washington Ave & 8th St (First Ward)",
       "px": [
         6755,
-        5232
+        5268
       ],
       "lngLat": [
         -95.36525,
@@ -417,8 +417,8 @@
       "id": "fw_10th_washington",
       "label": "Washington Ave & 10th St (First Ward)",
       "px": [
-        7535,
-        5332
+        7525,
+        5352
       ],
       "lngLat": [
         -95.36729,
@@ -465,8 +465,8 @@
       "id": "crawford_jefferson",
       "label": "Crawford St & Jefferson Ave",
       "px": [
-        5430,
-        1605
+        5425,
+        1568
       ],
       "lngLat": [
         -95.36452,
@@ -765,7 +765,7 @@
       "id": "fourth_san_felipe_heiner",
       "label": "Fourth Ward San Felipe Rd & Heiner St",
       "px": [
-        8370,
+        8340,
         3098
       ],
       "lngLat": [
@@ -1080,8 +1080,8 @@
       "story1891": "Brand-new Romanesque Revival brick church designed by Nicholas J. Clayton and opened in 1871 on Block 101, depicted here with its original 1871 facade prior to its 1884 tall bell tower.",
       "storyNow": "Still stands intact at 1618 Texas Avenue overlooking Minute Maid / Daikin Park as Houston's oldest surviving church building.",
       "px": [
-        3520,
-        2905
+        3555,
+        2975
       ],
       "hcad": "0011010000001",
       "featuredChip": true,
@@ -1699,8 +1699,8 @@
       "story1891": "Pre-railroad-boom local brewery run by Peter Gable on the east side of downtown Houston before large refrigerated breweries arrived in the 1890s.",
       "storyNow": "Redeveloped as downtown commercial and county government blocks expanded eastward.",
       "px": [
-        3985,
-        3775
+        3965,
+        3815
       ],
       "aliases": [
         "Brewery P. Gable",
